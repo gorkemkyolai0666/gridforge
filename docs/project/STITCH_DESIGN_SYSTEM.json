@@ -1,0 +1,987 @@
+{
+  "id": 3,
+  "jsonrpc": "2.0",
+  "result": {
+    "content": [
+      {
+        "text": "{\"projectId\":\"6684652286052432788\",\"sessionId\":\"13837769398855184511\",\"outputComponents\":[{\"designSystem\":{\"name\":\"assets/7cdaac8627ca4334b06cd18a216b43ef\",\"designSystem\":{\"displayName\":\"GridForge Internal Design System\",\"styleGuidelines\":\"## Brand & Style\\nThe design system is engineered for high-density data management, blending the rigor of relational databases with the intuitive flexibility of modern spreadsheets. The aesthetic, \\\"Spreadsheet-Chic,\\\" prioritizes information density and functional elegance to serve high-trust enterprise environments.\\n\\nThe style leverages **Light Glassmorphism** and **Minimalism**. By using translucent layers and precise geometry, the interface maintains a sense of depth without sacrificing performance or clarity. The emotional response is one of absolute control, architectural precision, and professional reliability. Every pixel is intentional, avoiding decorative \\\"fluff\\\" in favor of schema intelligence and structural clarity.\\n\\n## Layout & Spacing\\nThe layout follows a strict **12-column fluid grid** with a fixed **24px (1.5rem / p-6)** padding for main container units. \\n\\n- **Data Density:** Inside data grids, spacing tightens to a 4px baseline to maximize information per screen.\\n- **Breakpoints:** \\n  - **Desktop (1280px+):** Full 12-column visibility with persistent sidebars.\\n  - **Tablet (768px - 1279px):** 8-column grid, sidebars collapse to icons.\\n  - **Mobile (\\u003c767px):** 4-column grid, spreadsheet views utilize horizontal overflow scrolling for data integrity.\\n\\n## Elevation & Depth\\nDepth is established through **Tonal Layering** and **Glassmorphism** rather than traditional heavy shadows.\\n\\n- **Level 0 (Background):** Pearl White (#F8FAFC).\\n- **Level 1 (Cards/Surfaces):** White (#FFFFFF) with a 1px border (#E2E8F0) and a subtle `backdrop-filter: blur(12px)`.\\n- **Level 2 (Dropdowns/Modals):** Increased blur (20px) and a soft, wide ambient shadow (0px 10px 25px -5px rgba(0,0,0,0.05)) to separate active interactive layers from the grid.\\n- **Interaction:** Hovering over grid rows or interactive cards triggers a `duration-200` transition, slightly increasing the border-color contrast to Primary Teal.\\n\\n## Components\\n- **Buttons:** Primary buttons use a solid Teal fill with white DM Sans Bold text. Secondary buttons use a \\\"Ghost\\\" style: a 1px Teal border and Teal text.\\n- **Data Grid (Cells):** The core component. Features IBM Plex Mono text, 12px height, with a light gray bottom-border (#F1F5F9).\\n- **Chips/Badges:** Small, 2px rounded corners. Use light-tinted backgrounds (e.g., light coral background with dark coral text) for status indicators.\\n- **Input Fields:** Minimalist. White background, 1px border. On focus, the border transitions to Primary Teal with a subtle 2px outer glow.\\n- **Cards:** White surfaces with **p-6 padding**, rounded-xl corners, and a `backdrop-blur` effect when positioned over colored background gradients or map views.\\n- **Schema Visualizer:** Uses \\\"Nodes\\\" with 8px rounding, connected by 1px Primary Teal lines, utilizing the same glassmorphic surface treatment.\",\"theme\":{\"colorMode\":\"LIGHT\",\"font\":\"DM_SANS\",\"roundness\":\"ROUND_EIGHT\",\"customColor\":\"#0d9488\",\"headlineFont\":\"DM_SANS\",\"bodyFont\":\"DM_SANS\",\"namedColors\":{\"background\":\"#f8f9ff\",\"error\":\"#ba1a1a\",\"error_container\":\"#ffdad6\",\"inverse_on_surface\":\"#eaf1ff\",\"inverse_primary\":\"#6bd8cb\",\"inverse_surface\":\"#213145\",\"on_background\":\"#0b1c30\",\"on_error\":\"#ffffff\",\"on_error_container\":\"#93000a\",\"on_primary\":\"#ffffff\",\"on_primary_container\":\"#f4fffc\",\"on_primary_fixed\":\"#00201d\",\"on_primary_fixed_variant\":\"#005049\",\"on_secondary\":\"#ffffff\",\"on_secondary_container\":\"#5c2400\",\"on_secondary_fixed\":\"#341100\",\"on_secondary_fixed_variant\":\"#783200\",\"on_surface\":\"#0b1c30\",\"on_surface_variant\":\"#3d4947\",\"on_tertiary\":\"#ffffff\",\"on_tertiary_container\":\"#fffbff\",\"on_tertiary_fixed\":\"#07006c\",\"on_tertiary_fixed_variant\":\"#2f2ebe\",\"outline\":\"#6d7a77\",\"outline_variant\":\"#bcc9c6\",\"primary\":\"#00685f\",\"primary_container\":\"#008378\",\"primary_fixed\":\"#89f5e7\",\"primary_fixed_dim\":\"#6bd8cb\",\"secondary\":\"#9d4300\",\"secondary_container\":\"#fd761a\",\"secondary_fixed\":\"#ffdbca\",\"secondary_fixed_dim\":\"#ffb690\",\"surface\":\"#f8f9ff\",\"surface_bright\":\"#f8f9ff\",\"surface_container\":\"#e5eeff\",\"surface_container_high\":\"#dce9ff\",\"surface_container_highest\":\"#d3e4fe\",\"surface_container_low\":\"#eff4ff\",\"surface_container_lowest\":\"#ffffff\",\"surface_dim\":\"#cbdbf5\",\"surface_tint\":\"#006a61\",\"surface_variant\":\"#d3e4fe\",\"tertiary\":\"#4648d4\",\"tertiary_container\":\"#6063ee\",\"tertiary_fixed\":\"#e1e0ff\",\"tertiary_fixed_dim\":\"#c0c1ff\"},\"designMd\":\"---\\nname: GridForge Internal Design System\\ncolors:\\n  surface: '#f8f9ff'\\n  surface-dim: '#cbdbf5'\\n  surface-bright: '#f8f9ff'\\n  surface-container-lowest: '#ffffff'\\n  surface-container-low: '#eff4ff'\\n  surface-container: '#e5eeff'\\n  surface-container-high: '#dce9ff'\\n  surface-container-highest: '#d3e4fe'\\n  on-surface: '#0b1c30'\\n  on-surface-variant: '#3d4947'\\n  inverse-surface: '#213145'\\n  inverse-on-surface: '#eaf1ff'\\n  outline: '#6d7a77'\\n  outline-variant: '#bcc9c6'\\n  surface-tint: '#006a61'\\n  primary: '#00685f'\\n  on-primary: '#ffffff'\\n  primary-container: '#008378'\\n  on-primary-container: '#f4fffc'\\n  inverse-primary: '#6bd8cb'\\n  secondary: '#9d4300'\\n  on-secondary: '#ffffff'\\n  secondary-container: '#fd761a'\\n  on-secondary-container: '#5c2400'\\n  tertiary: '#4648d4'\\n  on-tertiary: '#ffffff'\\n  tertiary-container: '#6063ee'\\n  on-tertiary-container: '#fffbff'\\n  error: '#ba1a1a'\\n  on-error: '#ffffff'\\n  error-container: '#ffdad6'\\n  on-error-container: '#93000a'\\n  primary-fixed: '#89f5e7'\\n  primary-fixed-dim: '#6bd8cb'\\n  on-primary-fixed: '#00201d'\\n  on-primary-fixed-variant: '#005049'\\n  secondary-fixed: '#ffdbca'\\n  secondary-fixed-dim: '#ffb690'\\n  on-secondary-fixed: '#341100'\\n  on-secondary-fixed-variant: '#783200'\\n  tertiary-fixed: '#e1e0ff'\\n  tertiary-fixed-dim: '#c0c1ff'\\n  on-tertiary-fixed: '#07006c'\\n  on-tertiary-fixed-variant: '#2f2ebe'\\n  background: '#f8f9ff'\\n  on-background: '#0b1c30'\\n  surface-variant: '#d3e4fe'\\ntypography:\\n  headline-lg:\\n    fontFamily: DM Sans\\n    fontSize: 30px\\n    fontWeight: '700'\\n    lineHeight: 38px\\n    letterSpacing: -0.02em\\n  headline-lg-mobile:\\n    fontFamily: DM Sans\\n    fontSize: 24px\\n    fontWeight: '700'\\n    lineHeight: 32px\\n    letterSpacing: -0.01em\\n  headline-md:\\n    fontFamily: DM Sans\\n    fontSize: 20px\\n    fontWeight: '600'\\n    lineHeight: 28px\\n  body-md:\\n    fontFamily: DM Sans\\n    fontSize: 14px\\n    fontWeight: '400'\\n    lineHeight: 20px\\n  body-sm:\\n    fontFamily: DM Sans\\n    fontSize: 13px\\n    fontWeight: '400'\\n    lineHeight: 18px\\n  data-mono:\\n    fontFamily: IBM Plex Mono\\n    fontSize: 13px\\n    fontWeight: '450'\\n    lineHeight: 16px\\n  label-caps:\\n    fontFamily: DM Sans\\n    fontSize: 11px\\n    fontWeight: '700'\\n    lineHeight: 14px\\n    letterSpacing: 0.05em\\nrounded:\\n  sm: 0.25rem\\n  DEFAULT: 0.5rem\\n  md: 0.75rem\\n  lg: 1rem\\n  xl: 1.5rem\\n  full: 9999px\\nspacing:\\n  container-padding: 1.5rem\\n  gutter: 1rem\\n  cell-padding-x: 0.75rem\\n  cell-padding-y: 0.5rem\\n  grid-columns: '12'\\n---\\n\\n## Brand & Style\\nThe design system is engineered for high-density data management, blending the rigor of relational databases with the intuitive flexibility of modern spreadsheets. The aesthetic, \\\"Spreadsheet-Chic,\\\" prioritizes information density and functional elegance to serve high-trust enterprise environments.\\n\\nThe style leverages **Light Glassmorphism** and **Minimalism**. By using translucent layers and precise geometry, the interface maintains a sense of depth without sacrificing performance or clarity. The emotional response is one of absolute control, architectural precision, and professional reliability. Every pixel is intentional, avoiding decorative \\\"fluff\\\" in favor of schema intelligence and structural clarity.\\n\\n## Colors\\nThis design system utilizes a sophisticated palette centered on **Teal (#0D9488)** as the primary brand anchor, representing stability and precision. **Coral (#F97316)** serves as a secondary accent for high-priority actions and data highlights.\\n\\nThe background is a crisp **Pearl White (#F8FAFC)**, providing a low-strain canvas for long-duration work. Data states are communicated through a functional neutral scale and semantic colors:\\n- **Drift/Leak Severity:** Represented by a spectrum from Indigo (systemic) to Red (critical).\\n- **Surface Transparency:** Surface cards use a pure White (#FFFFFF) with an 80-90% opacity alpha channel when overlaid, enabling the glassmorphic backdrop-blur effect.\\n\\n## Typography\\nThe typographic system creates a clear hierarchy between UI navigation and raw data. \\n\\n- **DM Sans** is the workhorse for all interface elements, headings, and labels, chosen for its modern, geometric clarity and professional tone.\\n- **IBM Plex Mono** is reserved strictly for data-specific content: Field IDs, SQL snippets, cell values in the grid, and schema definitions. This distinction ensures the user instantly recognizes \\\"system\\\" vs. \\\"user\\\" data.\\n\\nFor the Turkish-first requirement, specific attention is paid to the heights of ascenders and descenders to ensure diacritics (ğ, ş, ı, İ) do not collide at high-density line heights.\\n\\n## Layout & Spacing\\nThe layout follows a strict **12-column fluid grid** with a fixed **24px (1.5rem / p-6)** padding for main container units. \\n\\n- **Data Density:** Inside data grids, spacing tightens to a 4px baseline to maximize information per screen.\\n- **Breakpoints:** \\n  - **Desktop (1280px+):** Full 12-column visibility with persistent sidebars.\\n  - **Tablet (768px - 1279px):** 8-column grid, sidebars collapse to icons.\\n  - **Mobile (\\u003c767px):** 4-column grid, spreadsheet views utilize horizontal overflow scrolling for data integrity.\\n\\n## Elevation & Depth\\nDepth is established through **Tonal Layering** and **Glassmorphism** rather than traditional heavy shadows.\\n\\n- **Level 0 (Background):** Pearl White (#F8FAFC).\\n- **Level 1 (Cards/Surfaces):** White (#FFFFFF) with a 1px border (#E2E8F0) and a subtle `backdrop-filter: blur(12px)`.\\n- **Level 2 (Dropdowns/Modals):** Increased blur (20px) and a soft, wide ambient shadow (0px 10px 25px -5px rgba(0,0,0,0.05)) to separate active interactive layers from the grid.\\n- **Interaction:** Hovering over grid rows or interactive cards triggers a `duration-200` transition, slightly increasing the border-color contrast to Primary Teal.\\n\\n## Shapes\\nThe shape language is \\\"Calculated Softness.\\\" While the system is professional, 12px (**rounded-xl**) corners on major surface cards prevent the UI from feeling dated or overly \\\"Windows 95-brutalist.\\\"\\n\\nSmaller components like input fields and buttons utilize 8px (**rounded-lg**) to maintain a tighter, more functional appearance. Data cells remain sharp (0px) or slightly rounded (2px) to ensure grid lines remain perfectly vertical/horizontal for readability.\\n\\n## Components\\n- **Buttons:** Primary buttons use a solid Teal fill with white DM Sans Bold text. Secondary buttons use a \\\"Ghost\\\" style: a 1px Teal border and Teal text.\\n- **Data Grid (Cells):** The core component. Features IBM Plex Mono text, 12px height, with a light gray bottom-border (#F1F5F9).\\n- **Chips/Badges:** Small, 2px rounded corners. Use light-tinted backgrounds (e.g., light coral background with dark coral text) for status indicators.\\n- **Input Fields:** Minimalist. White background, 1px border. On focus, the border transitions to Primary Teal with a subtle 2px outer glow.\\n- **Cards:** White surfaces with **p-6 padding**, rounded-xl corners, and a `backdrop-blur` effect when positioned over colored background gradients or map views.\\n- **Schema Visualizer:** Uses \\\"Nodes\\\" with 8px rounding, connected by 1px Primary Teal lines, utilizing the same glassmorphic surface treatment.\",\"colorVariant\":\"FIDELITY\",\"overridePrimaryColor\":\"#0d9488\",\"overrideSecondaryColor\":\"#f97316\",\"overrideTertiaryColor\":\"#6366f1\",\"overrideNeutralColor\":\"#64748b\",\"spacingScale\":2,\"typography\":{\"body-md\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"14px\",\"fontWeight\":\"400\",\"lineHeight\":\"20px\"},\"body-sm\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"13px\",\"fontWeight\":\"400\",\"lineHeight\":\"18px\"},\"data-mono\":{\"fontFamily\":\"IBM Plex Mono\",\"fontSize\":\"13px\",\"fontWeight\":\"450\",\"lineHeight\":\"16px\"},\"headline-lg\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"30px\",\"fontWeight\":\"700\",\"lineHeight\":\"38px\",\"letterSpacing\":\"-0.02em\"},\"headline-lg-mobile\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"24px\",\"fontWeight\":\"700\",\"lineHeight\":\"32px\",\"letterSpacing\":\"-0.01em\"},\"headline-md\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"20px\",\"fontWeight\":\"600\",\"lineHeight\":\"28px\"},\"label-caps\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"11px\",\"fontWeight\":\"700\",\"lineHeight\":\"14px\",\"letterSpacing\":\"0.05em\"}},\"spacing\":{\"cell-padding-x\":\"0.75rem\",\"cell-padding-y\":\"0.5rem\",\"container-padding\":\"1.5rem\",\"grid-columns\":\"12\",\"gutter\":\"1rem\"},\"headlineFontFamily\":\"Dm Sans\",\"bodyFontFamily\":\"Dm Sans\",\"labelFontFamily\":\"ibmPlexMono\"}},\"version\":\"1\"}},{\"design\":{\"screens\":[{\"screenshot\":{\"name\":\"projects/6684652286052432788/files/9bf2d60f08f444dea5654b0695fa7dd6\",\"downloadUrl\":\"https://lh3.googleusercontent.com/aida/AP1WRLs_mOMWqcz4f6USYzrcviqN9nIRHXcZ55QNLcSxfE4SgMNyJlFxZfgDma78Rq4G6KwwiC2B_-wrkYjgEAF-Ciuxtysq6vCkQLyeYS-eHURJpk0gOH9rs9ajIdyW_x0dGBaaiMO9N5Y4I44z1w1V-v-RM9vgqSf0VP9YN7fOGmVuGi4UKaS5imM6_GaPVn6VOw3WjfPsxdKELNeprwf9oL9q0v8uD-GMf8Vt1UDTcj91_s1pAGj8w6XjXg\"},\"htmlCode\":{\"name\":\"projects/6684652286052432788/files/62f64113e7834aa889d657d2bca3afef\",\"downloadUrl\":\"https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sXzgyNTdlMDQ4NmZkMjRhZWZhNThkZTU4ZjI3ZTg1YWU4EgsSBxCX08aC_BwYAZIBIwoKcHJvamVjdF9pZBIVQhM2Njg0NjUyMjg2MDUyNDMyNzg4&filename=&opi=96797242\",\"mimeType\":\"text/html\"},\"id\":\"6742ae1268334ab7be4c6fa8182334fa\",\"generatedBy\":\"figaro_agent\",\"width\":\"2560\",\"height\":\"2048\",\"title\":\"GridForge — Main Workspace\",\"prompt\":\"PAGE 1 — MAIN WORKSPACE: A high-density spreadsheet grid centered in the panel. Features:\\n- Left sidebar with base/table navigation and a 'Schema Drift' inbox quick-access icon (showing a notification badge).\\n- Right-side 'Field Inspector' slide-out drawer (open) showing formula dependency metadata and a 'Drift Rule' suggestion panel with p-6 padding.\\n- Grid cells showing data, with some columns marked with 'drift severity' badges (coral) or 'linked-record mismatch' chips.\\n- Pearl white background (#F8FAFC) with white glassmorphism cards.\\n- Layout: grid-cols-12 where the grid takes the majority. \\n- Turkish-first UI: Use Turkish labels for primary actions (e.g., 'Yeni Tablo', 'Şema Drifti').\",\"name\":\"projects/6684652286052432788/screens/6742ae1268334ab7be4c6fa8182334fa\",\"theme\":{\"colorMode\":\"LIGHT\",\"font\":\"DM_SANS\",\"roundness\":\"ROUND_EIGHT\",\"customColor\":\"#0d9488\",\"headlineFont\":\"DM_SANS\",\"bodyFont\":\"DM_SANS\",\"namedColors\":{\"background\":\"#f8f9ff\",\"error\":\"#ba1a1a\",\"error_container\":\"#ffdad6\",\"inverse_on_surface\":\"#eaf1ff\",\"inverse_primary\":\"#6bd8cb\",\"inverse_surface\":\"#213145\",\"on_background\":\"#0b1c30\",\"on_error\":\"#ffffff\",\"on_error_container\":\"#93000a\",\"on_primary\":\"#ffffff\",\"on_primary_container\":\"#f4fffc\",\"on_primary_fixed\":\"#00201d\",\"on_primary_fixed_variant\":\"#005049\",\"on_secondary\":\"#ffffff\",\"on_secondary_container\":\"#5c2400\",\"on_secondary_fixed\":\"#341100\",\"on_secondary_fixed_variant\":\"#783200\",\"on_surface\":\"#0b1c30\",\"on_surface_variant\":\"#3d4947\",\"on_tertiary\":\"#ffffff\",\"on_tertiary_container\":\"#fffbff\",\"on_tertiary_fixed\":\"#07006c\",\"on_tertiary_fixed_variant\":\"#2f2ebe\",\"outline\":\"#6d7a77\",\"outline_variant\":\"#bcc9c6\",\"primary\":\"#00685f\",\"primary_container\":\"#008378\",\"primary_fixed\":\"#89f5e7\",\"primary_fixed_dim\":\"#6bd8cb\",\"secondary\":\"#9d4300\",\"secondary_container\":\"#fd761a\",\"secondary_fixed\":\"#ffdbca\",\"secondary_fixed_dim\":\"#ffb690\",\"surface\":\"#f8f9ff\",\"surface_bright\":\"#f8f9ff\",\"surface_container\":\"#e5eeff\",\"surface_container_high\":\"#dce9ff\",\"surface_container_highest\":\"#d3e4fe\",\"surface_container_low\":\"#eff4ff\",\"surface_container_lowest\":\"#ffffff\",\"surface_dim\":\"#cbdbf5\",\"surface_tint\":\"#006a61\",\"surface_variant\":\"#d3e4fe\",\"tertiary\":\"#4648d4\",\"tertiary_container\":\"#6063ee\",\"tertiary_fixed\":\"#e1e0ff\",\"tertiary_fixed_dim\":\"#c0c1ff\"},\"colorVariant\":\"FIDELITY\",\"overridePrimaryColor\":\"#0d9488\",\"overrideSecondaryColor\":\"#f97316\",\"overrideTertiaryColor\":\"#6366f1\",\"overrideNeutralColor\":\"#64748b\",\"spacingScale\":2,\"typography\":{\"body-md\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"14px\",\"fontWeight\":\"400\",\"lineHeight\":\"20px\"},\"body-sm\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"13px\",\"fontWeight\":\"400\",\"lineHeight\":\"18px\"},\"data-mono\":{\"fontFamily\":\"IBM Plex Mono\",\"fontSize\":\"13px\",\"fontWeight\":\"450\",\"lineHeight\":\"16px\"},\"headline-lg\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"30px\",\"fontWeight\":\"700\",\"lineHeight\":\"38px\",\"letterSpacing\":\"-0.02em\"},\"headline-lg-mobile\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"24px\",\"fontWeight\":\"700\",\"lineHeight\":\"32px\",\"letterSpacing\":\"-0.01em\"},\"headline-md\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"20px\",\"fontWeight\":\"600\",\"lineHeight\":\"28px\"},\"label-caps\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"11px\",\"fontWeight\":\"700\",\"lineHeight\":\"14px\",\"letterSpacing\":\"0.05em\"}},\"spacing\":{\"cell-padding-x\":\"0.75rem\",\"cell-padding-y\":\"0.5rem\",\"container-padding\":\"1.5rem\",\"grid-columns\":\"12\",\"gutter\":\"1rem\"},\"headlineFontFamily\":\"Dm Sans\",\"bodyFontFamily\":\"Dm Sans\",\"labelFontFamily\":\"ibmPlexMono\"},\"deviceType\":\"DESKTOP\",\"screenType\":\"DESIGN\",\"screenMetadata\":{\"agentType\":\"PRO_AGENT\",\"status\":\"COMPLETE\"},\"designSystem\":{\"name\":\"assets/7cdaac8627ca4334b06cd18a216b43ef\",\"designSystem\":{\"displayName\":\"GridForge Internal Design System\",\"styleGuidelines\":\"## Brand & Style\\nThe design system is engineered for high-density data management, blending the rigor of relational databases with the intuitive flexibility of modern spreadsheets. The aesthetic, \\\"Spreadsheet-Chic,\\\" prioritizes information density and functional elegance to serve high-trust enterprise environments.\\n\\nThe style leverages **Light Glassmorphism** and **Minimalism**. By using translucent layers and precise geometry, the interface maintains a sense of depth without sacrificing performance or clarity. The emotional response is one of absolute control, architectural precision, and professional reliability. Every pixel is intentional, avoiding decorative \\\"fluff\\\" in favor of schema intelligence and structural clarity.\\n\\n## Layout & Spacing\\nThe layout follows a strict **12-column fluid grid** with a fixed **24px (1.5rem / p-6)** padding for main container units. \\n\\n- **Data Density:** Inside data grids, spacing tightens to a 4px baseline to maximize information per screen.\\n- **Breakpoints:** \\n  - **Desktop (1280px+):** Full 12-column visibility with persistent sidebars.\\n  - **Tablet (768px - 1279px):** 8-column grid, sidebars collapse to icons.\\n  - **Mobile (\\u003c767px):** 4-column grid, spreadsheet views utilize horizontal overflow scrolling for data integrity.\\n\\n## Elevation & Depth\\nDepth is established through **Tonal Layering** and **Glassmorphism** rather than traditional heavy shadows.\\n\\n- **Level 0 (Background):** Pearl White (#F8FAFC).\\n- **Level 1 (Cards/Surfaces):** White (#FFFFFF) with a 1px border (#E2E8F0) and a subtle `backdrop-filter: blur(12px)`.\\n- **Level 2 (Dropdowns/Modals):** Increased blur (20px) and a soft, wide ambient shadow (0px 10px 25px -5px rgba(0,0,0,0.05)) to separate active interactive layers from the grid.\\n- **Interaction:** Hovering over grid rows or interactive cards triggers a `duration-200` transition, slightly increasing the border-color contrast to Primary Teal.\\n\\n## Components\\n- **Buttons:** Primary buttons use a solid Teal fill with white DM Sans Bold text. Secondary buttons use a \\\"Ghost\\\" style: a 1px Teal border and Teal text.\\n- **Data Grid (Cells):** The core component. Features IBM Plex Mono text, 12px height, with a light gray bottom-border (#F1F5F9).\\n- **Chips/Badges:** Small, 2px rounded corners. Use light-tinted backgrounds (e.g., light coral background with dark coral text) for status indicators.\\n- **Input Fields:** Minimalist. White background, 1px border. On focus, the border transitions to Primary Teal with a subtle 2px outer glow.\\n- **Cards:** White surfaces with **p-6 padding**, rounded-xl corners, and a `backdrop-blur` effect when positioned over colored background gradients or map views.\\n- **Schema Visualizer:** Uses \\\"Nodes\\\" with 8px rounding, connected by 1px Primary Teal lines, utilizing the same glassmorphic surface treatment.\",\"theme\":{\"colorMode\":\"LIGHT\",\"font\":\"DM_SANS\",\"roundness\":\"ROUND_EIGHT\",\"customColor\":\"#0d9488\",\"headlineFont\":\"DM_SANS\",\"bodyFont\":\"DM_SANS\",\"namedColors\":{\"background\":\"#f8f9ff\",\"error\":\"#ba1a1a\",\"error_container\":\"#ffdad6\",\"inverse_on_surface\":\"#eaf1ff\",\"inverse_primary\":\"#6bd8cb\",\"inverse_surface\":\"#213145\",\"on_background\":\"#0b1c30\",\"on_error\":\"#ffffff\",\"on_error_container\":\"#93000a\",\"on_primary\":\"#ffffff\",\"on_primary_container\":\"#f4fffc\",\"on_primary_fixed\":\"#00201d\",\"on_primary_fixed_variant\":\"#005049\",\"on_secondary\":\"#ffffff\",\"on_secondary_container\":\"#5c2400\",\"on_secondary_fixed\":\"#341100\",\"on_secondary_fixed_variant\":\"#783200\",\"on_surface\":\"#0b1c30\",\"on_surface_variant\":\"#3d4947\",\"on_tertiary\":\"#ffffff\",\"on_tertiary_container\":\"#fffbff\",\"on_tertiary_fixed\":\"#07006c\",\"on_tertiary_fixed_variant\":\"#2f2ebe\",\"outline\":\"#6d7a77\",\"outline_variant\":\"#bcc9c6\",\"primary\":\"#00685f\",\"primary_container\":\"#008378\",\"primary_fixed\":\"#89f5e7\",\"primary_fixed_dim\":\"#6bd8cb\",\"secondary\":\"#9d4300\",\"secondary_container\":\"#fd761a\",\"secondary_fixed\":\"#ffdbca\",\"secondary_fixed_dim\":\"#ffb690\",\"surface\":\"#f8f9ff\",\"surface_bright\":\"#f8f9ff\",\"surface_container\":\"#e5eeff\",\"surface_container_high\":\"#dce9ff\",\"surface_container_highest\":\"#d3e4fe\",\"surface_container_low\":\"#eff4ff\",\"surface_container_lowest\":\"#ffffff\",\"surface_dim\":\"#cbdbf5\",\"surface_tint\":\"#006a61\",\"surface_variant\":\"#d3e4fe\",\"tertiary\":\"#4648d4\",\"tertiary_container\":\"#6063ee\",\"tertiary_fixed\":\"#e1e0ff\",\"tertiary_fixed_dim\":\"#c0c1ff\"},\"designMd\":\"---\\nname: GridForge Internal Design System\\ncolors:\\n  surface: '#f8f9ff'\\n  surface-dim: '#cbdbf5'\\n  surface-bright: '#f8f9ff'\\n  surface-container-lowest: '#ffffff'\\n  surface-container-low: '#eff4ff'\\n  surface-container: '#e5eeff'\\n  surface-container-high: '#dce9ff'\\n  surface-container-highest: '#d3e4fe'\\n  on-surface: '#0b1c30'\\n  on-surface-variant: '#3d4947'\\n  inverse-surface: '#213145'\\n  inverse-on-surface: '#eaf1ff'\\n  outline: '#6d7a77'\\n  outline-variant: '#bcc9c6'\\n  surface-tint: '#006a61'\\n  primary: '#00685f'\\n  on-primary: '#ffffff'\\n  primary-container: '#008378'\\n  on-primary-container: '#f4fffc'\\n  inverse-primary: '#6bd8cb'\\n  secondary: '#9d4300'\\n  on-secondary: '#ffffff'\\n  secondary-container: '#fd761a'\\n  on-secondary-container: '#5c2400'\\n  tertiary: '#4648d4'\\n  on-tertiary: '#ffffff'\\n  tertiary-container: '#6063ee'\\n  on-tertiary-container: '#fffbff'\\n  error: '#ba1a1a'\\n  on-error: '#ffffff'\\n  error-container: '#ffdad6'\\n  on-error-container: '#93000a'\\n  primary-fixed: '#89f5e7'\\n  primary-fixed-dim: '#6bd8cb'\\n  on-primary-fixed: '#00201d'\\n  on-primary-fixed-variant: '#005049'\\n  secondary-fixed: '#ffdbca'\\n  secondary-fixed-dim: '#ffb690'\\n  on-secondary-fixed: '#341100'\\n  on-secondary-fixed-variant: '#783200'\\n  tertiary-fixed: '#e1e0ff'\\n  tertiary-fixed-dim: '#c0c1ff'\\n  on-tertiary-fixed: '#07006c'\\n  on-tertiary-fixed-variant: '#2f2ebe'\\n  background: '#f8f9ff'\\n  on-background: '#0b1c30'\\n  surface-variant: '#d3e4fe'\\ntypography:\\n  headline-lg:\\n    fontFamily: DM Sans\\n    fontSize: 30px\\n    fontWeight: '700'\\n    lineHeight: 38px\\n    letterSpacing: -0.02em\\n  headline-lg-mobile:\\n    fontFamily: DM Sans\\n    fontSize: 24px\\n    fontWeight: '700'\\n    lineHeight: 32px\\n    letterSpacing: -0.01em\\n  headline-md:\\n    fontFamily: DM Sans\\n    fontSize: 20px\\n    fontWeight: '600'\\n    lineHeight: 28px\\n  body-md:\\n    fontFamily: DM Sans\\n    fontSize: 14px\\n    fontWeight: '400'\\n    lineHeight: 20px\\n  body-sm:\\n    fontFamily: DM Sans\\n    fontSize: 13px\\n    fontWeight: '400'\\n    lineHeight: 18px\\n  data-mono:\\n    fontFamily: IBM Plex Mono\\n    fontSize: 13px\\n    fontWeight: '450'\\n    lineHeight: 16px\\n  label-caps:\\n    fontFamily: DM Sans\\n    fontSize: 11px\\n    fontWeight: '700'\\n    lineHeight: 14px\\n    letterSpacing: 0.05em\\nrounded:\\n  sm: 0.25rem\\n  DEFAULT: 0.5rem\\n  md: 0.75rem\\n  lg: 1rem\\n  xl: 1.5rem\\n  full: 9999px\\nspacing:\\n  container-padding: 1.5rem\\n  gutter: 1rem\\n  cell-padding-x: 0.75rem\\n  cell-padding-y: 0.5rem\\n  grid-columns: '12'\\n---\\n\\n## Brand & Style\\nThe design system is engineered for high-density data management, blending the rigor of relational databases with the intuitive flexibility of modern spreadsheets. The aesthetic, \\\"Spreadsheet-Chic,\\\" prioritizes information density and functional elegance to serve high-trust enterprise environments.\\n\\nThe style leverages **Light Glassmorphism** and **Minimalism**. By using translucent layers and precise geometry, the interface maintains a sense of depth without sacrificing performance or clarity. The emotional response is one of absolute control, architectural precision, and professional reliability. Every pixel is intentional, avoiding decorative \\\"fluff\\\" in favor of schema intelligence and structural clarity.\\n\\n## Colors\\nThis design system utilizes a sophisticated palette centered on **Teal (#0D9488)** as the primary brand anchor, representing stability and precision. **Coral (#F97316)** serves as a secondary accent for high-priority actions and data highlights.\\n\\nThe background is a crisp **Pearl White (#F8FAFC)**, providing a low-strain canvas for long-duration work. Data states are communicated through a functional neutral scale and semantic colors:\\n- **Drift/Leak Severity:** Represented by a spectrum from Indigo (systemic) to Red (critical).\\n- **Surface Transparency:** Surface cards use a pure White (#FFFFFF) with an 80-90% opacity alpha channel when overlaid, enabling the glassmorphic backdrop-blur effect.\\n\\n## Typography\\nThe typographic system creates a clear hierarchy between UI navigation and raw data. \\n\\n- **DM Sans** is the workhorse for all interface elements, headings, and labels, chosen for its modern, geometric clarity and professional tone.\\n- **IBM Plex Mono** is reserved strictly for data-specific content: Field IDs, SQL snippets, cell values in the grid, and schema definitions. This distinction ensures the user instantly recognizes \\\"system\\\" vs. \\\"user\\\" data.\\n\\nFor the Turkish-first requirement, specific attention is paid to the heights of ascenders and descenders to ensure diacritics (ğ, ş, ı, İ) do not collide at high-density line heights.\\n\\n## Layout & Spacing\\nThe layout follows a strict **12-column fluid grid** with a fixed **24px (1.5rem / p-6)** padding for main container units. \\n\\n- **Data Density:** Inside data grids, spacing tightens to a 4px baseline to maximize information per screen.\\n- **Breakpoints:** \\n  - **Desktop (1280px+):** Full 12-column visibility with persistent sidebars.\\n  - **Tablet (768px - 1279px):** 8-column grid, sidebars collapse to icons.\\n  - **Mobile (\\u003c767px):** 4-column grid, spreadsheet views utilize horizontal overflow scrolling for data integrity.\\n\\n## Elevation & Depth\\nDepth is established through **Tonal Layering** and **Glassmorphism** rather than traditional heavy shadows.\\n\\n- **Level 0 (Background):** Pearl White (#F8FAFC).\\n- **Level 1 (Cards/Surfaces):** White (#FFFFFF) with a 1px border (#E2E8F0) and a subtle `backdrop-filter: blur(12px)`.\\n- **Level 2 (Dropdowns/Modals):** Increased blur (20px) and a soft, wide ambient shadow (0px 10px 25px -5px rgba(0,0,0,0.05)) to separate active interactive layers from the grid.\\n- **Interaction:** Hovering over grid rows or interactive cards triggers a `duration-200` transition, slightly increasing the border-color contrast to Primary Teal.\\n\\n## Shapes\\nThe shape language is \\\"Calculated Softness.\\\" While the system is professional, 12px (**rounded-xl**) corners on major surface cards prevent the UI from feeling dated or overly \\\"Windows 95-brutalist.\\\"\\n\\nSmaller components like input fields and buttons utilize 8px (**rounded-lg**) to maintain a tighter, more functional appearance. Data cells remain sharp (0px) or slightly rounded (2px) to ensure grid lines remain perfectly vertical/horizontal for readability.\\n\\n## Components\\n- **Buttons:** Primary buttons use a solid Teal fill with white DM Sans Bold text. Secondary buttons use a \\\"Ghost\\\" style: a 1px Teal border and Teal text.\\n- **Data Grid (Cells):** The core component. Features IBM Plex Mono text, 12px height, with a light gray bottom-border (#F1F5F9).\\n- **Chips/Badges:** Small, 2px rounded corners. Use light-tinted backgrounds (e.g., light coral background with dark coral text) for status indicators.\\n- **Input Fields:** Minimalist. White background, 1px border. On focus, the border transitions to Primary Teal with a subtle 2px outer glow.\\n- **Cards:** White surfaces with **p-6 padding**, rounded-xl corners, and a `backdrop-blur` effect when positioned over colored background gradients or map views.\\n- **Schema Visualizer:** Uses \\\"Nodes\\\" with 8px rounding, connected by 1px Primary Teal lines, utilizing the same glassmorphic surface treatment.\",\"colorVariant\":\"FIDELITY\",\"overridePrimaryColor\":\"#0d9488\",\"overrideSecondaryColor\":\"#f97316\",\"overrideTertiaryColor\":\"#6366f1\",\"overrideNeutralColor\":\"#64748b\",\"spacingScale\":2,\"typography\":{\"body-md\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"14px\",\"fontWeight\":\"400\",\"lineHeight\":\"20px\"},\"body-sm\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"13px\",\"fontWeight\":\"400\",\"lineHeight\":\"18px\"},\"data-mono\":{\"fontFamily\":\"IBM Plex Mono\",\"fontSize\":\"13px\",\"fontWeight\":\"450\",\"lineHeight\":\"16px\"},\"headline-lg\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"30px\",\"fontWeight\":\"700\",\"lineHeight\":\"38px\",\"letterSpacing\":\"-0.02em\"},\"headline-lg-mobile\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"24px\",\"fontWeight\":\"700\",\"lineHeight\":\"32px\",\"letterSpacing\":\"-0.01em\"},\"headline-md\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"20px\",\"fontWeight\":\"600\",\"lineHeight\":\"28px\"},\"label-caps\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"11px\",\"fontWeight\":\"700\",\"lineHeight\":\"14px\",\"letterSpacing\":\"0.05em\"}},\"spacing\":{\"cell-padding-x\":\"0.75rem\",\"cell-padding-y\":\"0.5rem\",\"container-padding\":\"1.5rem\",\"grid-columns\":\"12\",\"gutter\":\"1rem\"},\"headlineFontFamily\":\"Dm Sans\",\"bodyFontFamily\":\"Dm Sans\",\"labelFontFamily\":\"ibmPlexMono\"}},\"version\":\"1\"}},{\"screenshot\":{\"name\":\"projects/6684652286052432788/files/0d4d8a58cea64215b3f97362a9a038d1\",\"downloadUrl\":\"https://lh3.googleusercontent.com/aida/AP1WRLv_C9byLhaaSwNl1pFR5_LY6l4DjLQyGhyNdVNj07tNq2n7dF5LyKXgv5A-KRBK7zurR72Ylr_T564A6gcDqG5DnKIhQ2uI5nchfSa9mUnZmtmMUPXcrLXQlFERNi8pzyfO2d9pGxuMTHVfsc8NTy6zJPLZHUuDd852M5SRqMcdeRSJlFyZ7w7VjlMSfKG8hYsHUHuwmvxI1lzfTXN16zagd4n8RDcIGyJBMQOlLE0MuHcIgnnPWw0nhSQ\"},\"htmlCode\":{\"name\":\"projects/6684652286052432788/files/6f29b31268ee494580e2ee75ddeb0071\",\"downloadUrl\":\"https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sX2JkYzE2ZTdiM2JiNDQyZDlhMWMzMDllZGEzM2UzYjI3EgsSBxCX08aC_BwYAZIBIwoKcHJvamVjdF9pZBIVQhM2Njg0NjUyMjg2MDUyNDMyNzg4&filename=&opi=96797242\",\"mimeType\":\"text/html\"},\"id\":\"984da769756442239d7bc6b9c6771bc1\",\"generatedBy\":\"figaro_agent\",\"width\":\"2560\",\"height\":\"2048\",\"title\":\"GridForge — Team Settings\",\"prompt\":\"PAGE 3 — TEAM SETTINGS: Enterprise management panel. Features:\\n- Role assignment tables with crisp typography and p-6 padding.\\n- Billing status panel with clear 'Enterprise' branding.\\n- API Key matrices using IBM Plex Mono for the keys.\\n- User management list with status indicators and permission toggles.\\n- Glassmorphism surfaces and white backdrop-blurred cards.\\n- Subtle dark/light mode toggle in the corner.\",\"name\":\"projects/6684652286052432788/screens/984da769756442239d7bc6b9c6771bc1\",\"theme\":{\"colorMode\":\"LIGHT\",\"font\":\"DM_SANS\",\"roundness\":\"ROUND_EIGHT\",\"customColor\":\"#0d9488\",\"headlineFont\":\"DM_SANS\",\"bodyFont\":\"DM_SANS\",\"namedColors\":{\"background\":\"#f8f9ff\",\"error\":\"#ba1a1a\",\"error_container\":\"#ffdad6\",\"inverse_on_surface\":\"#eaf1ff\",\"inverse_primary\":\"#6bd8cb\",\"inverse_surface\":\"#213145\",\"on_background\":\"#0b1c30\",\"on_error\":\"#ffffff\",\"on_error_container\":\"#93000a\",\"on_primary\":\"#ffffff\",\"on_primary_container\":\"#f4fffc\",\"on_primary_fixed\":\"#00201d\",\"on_primary_fixed_variant\":\"#005049\",\"on_secondary\":\"#ffffff\",\"on_secondary_container\":\"#5c2400\",\"on_secondary_fixed\":\"#341100\",\"on_secondary_fixed_variant\":\"#783200\",\"on_surface\":\"#0b1c30\",\"on_surface_variant\":\"#3d4947\",\"on_tertiary\":\"#ffffff\",\"on_tertiary_container\":\"#fffbff\",\"on_tertiary_fixed\":\"#07006c\",\"on_tertiary_fixed_variant\":\"#2f2ebe\",\"outline\":\"#6d7a77\",\"outline_variant\":\"#bcc9c6\",\"primary\":\"#00685f\",\"primary_container\":\"#008378\",\"primary_fixed\":\"#89f5e7\",\"primary_fixed_dim\":\"#6bd8cb\",\"secondary\":\"#9d4300\",\"secondary_container\":\"#fd761a\",\"secondary_fixed\":\"#ffdbca\",\"secondary_fixed_dim\":\"#ffb690\",\"surface\":\"#f8f9ff\",\"surface_bright\":\"#f8f9ff\",\"surface_container\":\"#e5eeff\",\"surface_container_high\":\"#dce9ff\",\"surface_container_highest\":\"#d3e4fe\",\"surface_container_low\":\"#eff4ff\",\"surface_container_lowest\":\"#ffffff\",\"surface_dim\":\"#cbdbf5\",\"surface_tint\":\"#006a61\",\"surface_variant\":\"#d3e4fe\",\"tertiary\":\"#4648d4\",\"tertiary_container\":\"#6063ee\",\"tertiary_fixed\":\"#e1e0ff\",\"tertiary_fixed_dim\":\"#c0c1ff\"},\"colorVariant\":\"FIDELITY\",\"overridePrimaryColor\":\"#0d9488\",\"overrideSecondaryColor\":\"#f97316\",\"overrideTertiaryColor\":\"#6366f1\",\"overrideNeutralColor\":\"#64748b\",\"spacingScale\":2,\"typography\":{\"body-md\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"14px\",\"fontWeight\":\"400\",\"lineHeight\":\"20px\"},\"body-sm\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"13px\",\"fontWeight\":\"400\",\"lineHeight\":\"18px\"},\"data-mono\":{\"fontFamily\":\"IBM Plex Mono\",\"fontSize\":\"13px\",\"fontWeight\":\"450\",\"lineHeight\":\"16px\"},\"headline-lg\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"30px\",\"fontWeight\":\"700\",\"lineHeight\":\"38px\",\"letterSpacing\":\"-0.02em\"},\"headline-lg-mobile\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"24px\",\"fontWeight\":\"700\",\"lineHeight\":\"32px\",\"letterSpacing\":\"-0.01em\"},\"headline-md\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"20px\",\"fontWeight\":\"600\",\"lineHeight\":\"28px\"},\"label-caps\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"11px\",\"fontWeight\":\"700\",\"lineHeight\":\"14px\",\"letterSpacing\":\"0.05em\"}},\"spacing\":{\"cell-padding-x\":\"0.75rem\",\"cell-padding-y\":\"0.5rem\",\"container-padding\":\"1.5rem\",\"grid-columns\":\"12\",\"gutter\":\"1rem\"},\"headlineFontFamily\":\"Dm Sans\",\"bodyFontFamily\":\"Dm Sans\",\"labelFontFamily\":\"ibmPlexMono\"},\"deviceType\":\"DESKTOP\",\"screenType\":\"DESIGN\",\"screenMetadata\":{\"agentType\":\"PRO_AGENT\",\"status\":\"COMPLETE\"},\"designSystem\":{\"name\":\"assets/7cdaac8627ca4334b06cd18a216b43ef\",\"designSystem\":{\"displayName\":\"GridForge Internal Design System\",\"styleGuidelines\":\"## Brand & Style\\nThe design system is engineered for high-density data management, blending the rigor of relational databases with the intuitive flexibility of modern spreadsheets. The aesthetic, \\\"Spreadsheet-Chic,\\\" prioritizes information density and functional elegance to serve high-trust enterprise environments.\\n\\nThe style leverages **Light Glassmorphism** and **Minimalism**. By using translucent layers and precise geometry, the interface maintains a sense of depth without sacrificing performance or clarity. The emotional response is one of absolute control, architectural precision, and professional reliability. Every pixel is intentional, avoiding decorative \\\"fluff\\\" in favor of schema intelligence and structural clarity.\\n\\n## Layout & Spacing\\nThe layout follows a strict **12-column fluid grid** with a fixed **24px (1.5rem / p-6)** padding for main container units. \\n\\n- **Data Density:** Inside data grids, spacing tightens to a 4px baseline to maximize information per screen.\\n- **Breakpoints:** \\n  - **Desktop (1280px+):** Full 12-column visibility with persistent sidebars.\\n  - **Tablet (768px - 1279px):** 8-column grid, sidebars collapse to icons.\\n  - **Mobile (\\u003c767px):** 4-column grid, spreadsheet views utilize horizontal overflow scrolling for data integrity.\\n\\n## Elevation & Depth\\nDepth is established through **Tonal Layering** and **Glassmorphism** rather than traditional heavy shadows.\\n\\n- **Level 0 (Background):** Pearl White (#F8FAFC).\\n- **Level 1 (Cards/Surfaces):** White (#FFFFFF) with a 1px border (#E2E8F0) and a subtle `backdrop-filter: blur(12px)`.\\n- **Level 2 (Dropdowns/Modals):** Increased blur (20px) and a soft, wide ambient shadow (0px 10px 25px -5px rgba(0,0,0,0.05)) to separate active interactive layers from the grid.\\n- **Interaction:** Hovering over grid rows or interactive cards triggers a `duration-200` transition, slightly increasing the border-color contrast to Primary Teal.\\n\\n## Components\\n- **Buttons:** Primary buttons use a solid Teal fill with white DM Sans Bold text. Secondary buttons use a \\\"Ghost\\\" style: a 1px Teal border and Teal text.\\n- **Data Grid (Cells):** The core component. Features IBM Plex Mono text, 12px height, with a light gray bottom-border (#F1F5F9).\\n- **Chips/Badges:** Small, 2px rounded corners. Use light-tinted backgrounds (e.g., light coral background with dark coral text) for status indicators.\\n- **Input Fields:** Minimalist. White background, 1px border. On focus, the border transitions to Primary Teal with a subtle 2px outer glow.\\n- **Cards:** White surfaces with **p-6 padding**, rounded-xl corners, and a `backdrop-blur` effect when positioned over colored background gradients or map views.\\n- **Schema Visualizer:** Uses \\\"Nodes\\\" with 8px rounding, connected by 1px Primary Teal lines, utilizing the same glassmorphic surface treatment.\",\"theme\":{\"colorMode\":\"LIGHT\",\"font\":\"DM_SANS\",\"roundness\":\"ROUND_EIGHT\",\"customColor\":\"#0d9488\",\"headlineFont\":\"DM_SANS\",\"bodyFont\":\"DM_SANS\",\"namedColors\":{\"background\":\"#f8f9ff\",\"error\":\"#ba1a1a\",\"error_container\":\"#ffdad6\",\"inverse_on_surface\":\"#eaf1ff\",\"inverse_primary\":\"#6bd8cb\",\"inverse_surface\":\"#213145\",\"on_background\":\"#0b1c30\",\"on_error\":\"#ffffff\",\"on_error_container\":\"#93000a\",\"on_primary\":\"#ffffff\",\"on_primary_container\":\"#f4fffc\",\"on_primary_fixed\":\"#00201d\",\"on_primary_fixed_variant\":\"#005049\",\"on_secondary\":\"#ffffff\",\"on_secondary_container\":\"#5c2400\",\"on_secondary_fixed\":\"#341100\",\"on_secondary_fixed_variant\":\"#783200\",\"on_surface\":\"#0b1c30\",\"on_surface_variant\":\"#3d4947\",\"on_tertiary\":\"#ffffff\",\"on_tertiary_container\":\"#fffbff\",\"on_tertiary_fixed\":\"#07006c\",\"on_tertiary_fixed_variant\":\"#2f2ebe\",\"outline\":\"#6d7a77\",\"outline_variant\":\"#bcc9c6\",\"primary\":\"#00685f\",\"primary_container\":\"#008378\",\"primary_fixed\":\"#89f5e7\",\"primary_fixed_dim\":\"#6bd8cb\",\"secondary\":\"#9d4300\",\"secondary_container\":\"#fd761a\",\"secondary_fixed\":\"#ffdbca\",\"secondary_fixed_dim\":\"#ffb690\",\"surface\":\"#f8f9ff\",\"surface_bright\":\"#f8f9ff\",\"surface_container\":\"#e5eeff\",\"surface_container_high\":\"#dce9ff\",\"surface_container_highest\":\"#d3e4fe\",\"surface_container_low\":\"#eff4ff\",\"surface_container_lowest\":\"#ffffff\",\"surface_dim\":\"#cbdbf5\",\"surface_tint\":\"#006a61\",\"surface_variant\":\"#d3e4fe\",\"tertiary\":\"#4648d4\",\"tertiary_container\":\"#6063ee\",\"tertiary_fixed\":\"#e1e0ff\",\"tertiary_fixed_dim\":\"#c0c1ff\"},\"designMd\":\"---\\nname: GridForge Internal Design System\\ncolors:\\n  surface: '#f8f9ff'\\n  surface-dim: '#cbdbf5'\\n  surface-bright: '#f8f9ff'\\n  surface-container-lowest: '#ffffff'\\n  surface-container-low: '#eff4ff'\\n  surface-container: '#e5eeff'\\n  surface-container-high: '#dce9ff'\\n  surface-container-highest: '#d3e4fe'\\n  on-surface: '#0b1c30'\\n  on-surface-variant: '#3d4947'\\n  inverse-surface: '#213145'\\n  inverse-on-surface: '#eaf1ff'\\n  outline: '#6d7a77'\\n  outline-variant: '#bcc9c6'\\n  surface-tint: '#006a61'\\n  primary: '#00685f'\\n  on-primary: '#ffffff'\\n  primary-container: '#008378'\\n  on-primary-container: '#f4fffc'\\n  inverse-primary: '#6bd8cb'\\n  secondary: '#9d4300'\\n  on-secondary: '#ffffff'\\n  secondary-container: '#fd761a'\\n  on-secondary-container: '#5c2400'\\n  tertiary: '#4648d4'\\n  on-tertiary: '#ffffff'\\n  tertiary-container: '#6063ee'\\n  on-tertiary-container: '#fffbff'\\n  error: '#ba1a1a'\\n  on-error: '#ffffff'\\n  error-container: '#ffdad6'\\n  on-error-container: '#93000a'\\n  primary-fixed: '#89f5e7'\\n  primary-fixed-dim: '#6bd8cb'\\n  on-primary-fixed: '#00201d'\\n  on-primary-fixed-variant: '#005049'\\n  secondary-fixed: '#ffdbca'\\n  secondary-fixed-dim: '#ffb690'\\n  on-secondary-fixed: '#341100'\\n  on-secondary-fixed-variant: '#783200'\\n  tertiary-fixed: '#e1e0ff'\\n  tertiary-fixed-dim: '#c0c1ff'\\n  on-tertiary-fixed: '#07006c'\\n  on-tertiary-fixed-variant: '#2f2ebe'\\n  background: '#f8f9ff'\\n  on-background: '#0b1c30'\\n  surface-variant: '#d3e4fe'\\ntypography:\\n  headline-lg:\\n    fontFamily: DM Sans\\n    fontSize: 30px\\n    fontWeight: '700'\\n    lineHeight: 38px\\n    letterSpacing: -0.02em\\n  headline-lg-mobile:\\n    fontFamily: DM Sans\\n    fontSize: 24px\\n    fontWeight: '700'\\n    lineHeight: 32px\\n    letterSpacing: -0.01em\\n  headline-md:\\n    fontFamily: DM Sans\\n    fontSize: 20px\\n    fontWeight: '600'\\n    lineHeight: 28px\\n  body-md:\\n    fontFamily: DM Sans\\n    fontSize: 14px\\n    fontWeight: '400'\\n    lineHeight: 20px\\n  body-sm:\\n    fontFamily: DM Sans\\n    fontSize: 13px\\n    fontWeight: '400'\\n    lineHeight: 18px\\n  data-mono:\\n    fontFamily: IBM Plex Mono\\n    fontSize: 13px\\n    fontWeight: '450'\\n    lineHeight: 16px\\n  label-caps:\\n    fontFamily: DM Sans\\n    fontSize: 11px\\n    fontWeight: '700'\\n    lineHeight: 14px\\n    letterSpacing: 0.05em\\nrounded:\\n  sm: 0.25rem\\n  DEFAULT: 0.5rem\\n  md: 0.75rem\\n  lg: 1rem\\n  xl: 1.5rem\\n  full: 9999px\\nspacing:\\n  container-padding: 1.5rem\\n  gutter: 1rem\\n  cell-padding-x: 0.75rem\\n  cell-padding-y: 0.5rem\\n  grid-columns: '12'\\n---\\n\\n## Brand & Style\\nThe design system is engineered for high-density data management, blending the rigor of relational databases with the intuitive flexibility of modern spreadsheets. The aesthetic, \\\"Spreadsheet-Chic,\\\" prioritizes information density and functional elegance to serve high-trust enterprise environments.\\n\\nThe style leverages **Light Glassmorphism** and **Minimalism**. By using translucent layers and precise geometry, the interface maintains a sense of depth without sacrificing performance or clarity. The emotional response is one of absolute control, architectural precision, and professional reliability. Every pixel is intentional, avoiding decorative \\\"fluff\\\" in favor of schema intelligence and structural clarity.\\n\\n## Colors\\nThis design system utilizes a sophisticated palette centered on **Teal (#0D9488)** as the primary brand anchor, representing stability and precision. **Coral (#F97316)** serves as a secondary accent for high-priority actions and data highlights.\\n\\nThe background is a crisp **Pearl White (#F8FAFC)**, providing a low-strain canvas for long-duration work. Data states are communicated through a functional neutral scale and semantic colors:\\n- **Drift/Leak Severity:** Represented by a spectrum from Indigo (systemic) to Red (critical).\\n- **Surface Transparency:** Surface cards use a pure White (#FFFFFF) with an 80-90% opacity alpha channel when overlaid, enabling the glassmorphic backdrop-blur effect.\\n\\n## Typography\\nThe typographic system creates a clear hierarchy between UI navigation and raw data. \\n\\n- **DM Sans** is the workhorse for all interface elements, headings, and labels, chosen for its modern, geometric clarity and professional tone.\\n- **IBM Plex Mono** is reserved strictly for data-specific content: Field IDs, SQL snippets, cell values in the grid, and schema definitions. This distinction ensures the user instantly recognizes \\\"system\\\" vs. \\\"user\\\" data.\\n\\nFor the Turkish-first requirement, specific attention is paid to the heights of ascenders and descenders to ensure diacritics (ğ, ş, ı, İ) do not collide at high-density line heights.\\n\\n## Layout & Spacing\\nThe layout follows a strict **12-column fluid grid** with a fixed **24px (1.5rem / p-6)** padding for main container units. \\n\\n- **Data Density:** Inside data grids, spacing tightens to a 4px baseline to maximize information per screen.\\n- **Breakpoints:** \\n  - **Desktop (1280px+):** Full 12-column visibility with persistent sidebars.\\n  - **Tablet (768px - 1279px):** 8-column grid, sidebars collapse to icons.\\n  - **Mobile (\\u003c767px):** 4-column grid, spreadsheet views utilize horizontal overflow scrolling for data integrity.\\n\\n## Elevation & Depth\\nDepth is established through **Tonal Layering** and **Glassmorphism** rather than traditional heavy shadows.\\n\\n- **Level 0 (Background):** Pearl White (#F8FAFC).\\n- **Level 1 (Cards/Surfaces):** White (#FFFFFF) with a 1px border (#E2E8F0) and a subtle `backdrop-filter: blur(12px)`.\\n- **Level 2 (Dropdowns/Modals):** Increased blur (20px) and a soft, wide ambient shadow (0px 10px 25px -5px rgba(0,0,0,0.05)) to separate active interactive layers from the grid.\\n- **Interaction:** Hovering over grid rows or interactive cards triggers a `duration-200` transition, slightly increasing the border-color contrast to Primary Teal.\\n\\n## Shapes\\nThe shape language is \\\"Calculated Softness.\\\" While the system is professional, 12px (**rounded-xl**) corners on major surface cards prevent the UI from feeling dated or overly \\\"Windows 95-brutalist.\\\"\\n\\nSmaller components like input fields and buttons utilize 8px (**rounded-lg**) to maintain a tighter, more functional appearance. Data cells remain sharp (0px) or slightly rounded (2px) to ensure grid lines remain perfectly vertical/horizontal for readability.\\n\\n## Components\\n- **Buttons:** Primary buttons use a solid Teal fill with white DM Sans Bold text. Secondary buttons use a \\\"Ghost\\\" style: a 1px Teal border and Teal text.\\n- **Data Grid (Cells):** The core component. Features IBM Plex Mono text, 12px height, with a light gray bottom-border (#F1F5F9).\\n- **Chips/Badges:** Small, 2px rounded corners. Use light-tinted backgrounds (e.g., light coral background with dark coral text) for status indicators.\\n- **Input Fields:** Minimalist. White background, 1px border. On focus, the border transitions to Primary Teal with a subtle 2px outer glow.\\n- **Cards:** White surfaces with **p-6 padding**, rounded-xl corners, and a `backdrop-blur` effect when positioned over colored background gradients or map views.\\n- **Schema Visualizer:** Uses \\\"Nodes\\\" with 8px rounding, connected by 1px Primary Teal lines, utilizing the same glassmorphic surface treatment.\",\"colorVariant\":\"FIDELITY\",\"overridePrimaryColor\":\"#0d9488\",\"overrideSecondaryColor\":\"#f97316\",\"overrideTertiaryColor\":\"#6366f1\",\"overrideNeutralColor\":\"#64748b\",\"spacingScale\":2,\"typography\":{\"body-md\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"14px\",\"fontWeight\":\"400\",\"lineHeight\":\"20px\"},\"body-sm\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"13px\",\"fontWeight\":\"400\",\"lineHeight\":\"18px\"},\"data-mono\":{\"fontFamily\":\"IBM Plex Mono\",\"fontSize\":\"13px\",\"fontWeight\":\"450\",\"lineHeight\":\"16px\"},\"headline-lg\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"30px\",\"fontWeight\":\"700\",\"lineHeight\":\"38px\",\"letterSpacing\":\"-0.02em\"},\"headline-lg-mobile\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"24px\",\"fontWeight\":\"700\",\"lineHeight\":\"32px\",\"letterSpacing\":\"-0.01em\"},\"headline-md\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"20px\",\"fontWeight\":\"600\",\"lineHeight\":\"28px\"},\"label-caps\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"11px\",\"fontWeight\":\"700\",\"lineHeight\":\"14px\",\"letterSpacing\":\"0.05em\"}},\"spacing\":{\"cell-padding-x\":\"0.75rem\",\"cell-padding-y\":\"0.5rem\",\"container-padding\":\"1.5rem\",\"grid-columns\":\"12\",\"gutter\":\"1rem\"},\"headlineFontFamily\":\"Dm Sans\",\"bodyFontFamily\":\"Dm Sans\",\"labelFontFamily\":\"ibmPlexMono\"}},\"version\":\"1\"}},{\"screenshot\":{\"name\":\"projects/6684652286052432788/files/e58185d52f764a43a7d3020f10cb1dc4\",\"downloadUrl\":\"https://lh3.googleusercontent.com/aida/AP1WRLt7AwHSKqn_gMRV4EglIDchWuGa2NpRb0Vwg_Z_ZV3swN7bYNk7ptsV1NQ4JPMZfkQAzVrGFkCLkVTZBiPJIFXh3l3h4T270t2e4I22JoQEyTA-gnlYzworwTXGq0SWyarAu6EgYiQHjpLj2Q6D-4iFwf0bW27qvRw65_yNZrK_w5nt3qb7bpUp1p9syk9du4Yx6T9VQWOd5cB_B8zVoIuYIJWf4v6qLUkk-_WsPAdShplUMFHBA8GylT0\"},\"htmlCode\":{\"name\":\"projects/6684652286052432788/files/39bc00ece7574c0fbbfe048dfe0ff421\",\"downloadUrl\":\"https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sXzM5MWJmM2I4NDBkNzQ3MzBhZTBiYjFlODViMGNjOWFmEgsSBxCX08aC_BwYAZIBIwoKcHJvamVjdF9pZBIVQhM2Njg0NjUyMjg2MDUyNDMyNzg4&filename=&opi=96797242\",\"mimeType\":\"text/html\"},\"id\":\"6bd7fd0a575640fd9932f001f0ff8a54\",\"generatedBy\":\"figaro_agent\",\"width\":\"2560\",\"height\":\"2048\",\"title\":\"GridForge — Metrics Dashboard\",\"prompt\":\"PAGE 2 — METRICS DASHBOARD: A high-density analytical dashboard focused on formula health. Features:\\n- 'Formula Dependency Heatmap': A grid-cols-12 layout of heatmap cells colored from teal (healthy) to coral (leak/overload).\\n- 'Recovery Score' trend lines and charts.\\n- Monetization tier indicators (Starter/Pro/Enterprise) shown as crisp badges in the header or sidebar.\\n- Grid background with a subtle dot texture.\\n- DM Sans for UI text and IBM Plex Mono for the recovery scores and field IDs.\\n- 'Leak severity' colors used for status indicators.\",\"name\":\"projects/6684652286052432788/screens/6bd7fd0a575640fd9932f001f0ff8a54\",\"theme\":{\"colorMode\":\"LIGHT\",\"font\":\"DM_SANS\",\"roundness\":\"ROUND_EIGHT\",\"customColor\":\"#0d9488\",\"headlineFont\":\"DM_SANS\",\"bodyFont\":\"DM_SANS\",\"namedColors\":{\"background\":\"#f8f9ff\",\"error\":\"#ba1a1a\",\"error_container\":\"#ffdad6\",\"inverse_on_surface\":\"#eaf1ff\",\"inverse_primary\":\"#6bd8cb\",\"inverse_surface\":\"#213145\",\"on_background\":\"#0b1c30\",\"on_error\":\"#ffffff\",\"on_error_container\":\"#93000a\",\"on_primary\":\"#ffffff\",\"on_primary_container\":\"#f4fffc\",\"on_primary_fixed\":\"#00201d\",\"on_primary_fixed_variant\":\"#005049\",\"on_secondary\":\"#ffffff\",\"on_secondary_container\":\"#5c2400\",\"on_secondary_fixed\":\"#341100\",\"on_secondary_fixed_variant\":\"#783200\",\"on_surface\":\"#0b1c30\",\"on_surface_variant\":\"#3d4947\",\"on_tertiary\":\"#ffffff\",\"on_tertiary_container\":\"#fffbff\",\"on_tertiary_fixed\":\"#07006c\",\"on_tertiary_fixed_variant\":\"#2f2ebe\",\"outline\":\"#6d7a77\",\"outline_variant\":\"#bcc9c6\",\"primary\":\"#00685f\",\"primary_container\":\"#008378\",\"primary_fixed\":\"#89f5e7\",\"primary_fixed_dim\":\"#6bd8cb\",\"secondary\":\"#9d4300\",\"secondary_container\":\"#fd761a\",\"secondary_fixed\":\"#ffdbca\",\"secondary_fixed_dim\":\"#ffb690\",\"surface\":\"#f8f9ff\",\"surface_bright\":\"#f8f9ff\",\"surface_container\":\"#e5eeff\",\"surface_container_high\":\"#dce9ff\",\"surface_container_highest\":\"#d3e4fe\",\"surface_container_low\":\"#eff4ff\",\"surface_container_lowest\":\"#ffffff\",\"surface_dim\":\"#cbdbf5\",\"surface_tint\":\"#006a61\",\"surface_variant\":\"#d3e4fe\",\"tertiary\":\"#4648d4\",\"tertiary_container\":\"#6063ee\",\"tertiary_fixed\":\"#e1e0ff\",\"tertiary_fixed_dim\":\"#c0c1ff\"},\"colorVariant\":\"FIDELITY\",\"overridePrimaryColor\":\"#0d9488\",\"overrideSecondaryColor\":\"#f97316\",\"overrideTertiaryColor\":\"#6366f1\",\"overrideNeutralColor\":\"#64748b\",\"spacingScale\":2,\"typography\":{\"body-md\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"14px\",\"fontWeight\":\"400\",\"lineHeight\":\"20px\"},\"body-sm\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"13px\",\"fontWeight\":\"400\",\"lineHeight\":\"18px\"},\"data-mono\":{\"fontFamily\":\"IBM Plex Mono\",\"fontSize\":\"13px\",\"fontWeight\":\"450\",\"lineHeight\":\"16px\"},\"headline-lg\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"30px\",\"fontWeight\":\"700\",\"lineHeight\":\"38px\",\"letterSpacing\":\"-0.02em\"},\"headline-lg-mobile\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"24px\",\"fontWeight\":\"700\",\"lineHeight\":\"32px\",\"letterSpacing\":\"-0.01em\"},\"headline-md\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"20px\",\"fontWeight\":\"600\",\"lineHeight\":\"28px\"},\"label-caps\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"11px\",\"fontWeight\":\"700\",\"lineHeight\":\"14px\",\"letterSpacing\":\"0.05em\"}},\"spacing\":{\"cell-padding-x\":\"0.75rem\",\"cell-padding-y\":\"0.5rem\",\"container-padding\":\"1.5rem\",\"grid-columns\":\"12\",\"gutter\":\"1rem\"},\"headlineFontFamily\":\"Dm Sans\",\"bodyFontFamily\":\"Dm Sans\",\"labelFontFamily\":\"ibmPlexMono\"},\"deviceType\":\"DESKTOP\",\"screenType\":\"DESIGN\",\"screenMetadata\":{\"agentType\":\"PRO_AGENT\",\"status\":\"COMPLETE\"},\"designSystem\":{\"name\":\"assets/7cdaac8627ca4334b06cd18a216b43ef\",\"designSystem\":{\"displayName\":\"GridForge Internal Design System\",\"styleGuidelines\":\"## Brand & Style\\nThe design system is engineered for high-density data management, blending the rigor of relational databases with the intuitive flexibility of modern spreadsheets. The aesthetic, \\\"Spreadsheet-Chic,\\\" prioritizes information density and functional elegance to serve high-trust enterprise environments.\\n\\nThe style leverages **Light Glassmorphism** and **Minimalism**. By using translucent layers and precise geometry, the interface maintains a sense of depth without sacrificing performance or clarity. The emotional response is one of absolute control, architectural precision, and professional reliability. Every pixel is intentional, avoiding decorative \\\"fluff\\\" in favor of schema intelligence and structural clarity.\\n\\n## Layout & Spacing\\nThe layout follows a strict **12-column fluid grid** with a fixed **24px (1.5rem / p-6)** padding for main container units. \\n\\n- **Data Density:** Inside data grids, spacing tightens to a 4px baseline to maximize information per screen.\\n- **Breakpoints:** \\n  - **Desktop (1280px+):** Full 12-column visibility with persistent sidebars.\\n  - **Tablet (768px - 1279px):** 8-column grid, sidebars collapse to icons.\\n  - **Mobile (\\u003c767px):** 4-column grid, spreadsheet views utilize horizontal overflow scrolling for data integrity.\\n\\n## Elevation & Depth\\nDepth is established through **Tonal Layering** and **Glassmorphism** rather than traditional heavy shadows.\\n\\n- **Level 0 (Background):** Pearl White (#F8FAFC).\\n- **Level 1 (Cards/Surfaces):** White (#FFFFFF) with a 1px border (#E2E8F0) and a subtle `backdrop-filter: blur(12px)`.\\n- **Level 2 (Dropdowns/Modals):** Increased blur (20px) and a soft, wide ambient shadow (0px 10px 25px -5px rgba(0,0,0,0.05)) to separate active interactive layers from the grid.\\n- **Interaction:** Hovering over grid rows or interactive cards triggers a `duration-200` transition, slightly increasing the border-color contrast to Primary Teal.\\n\\n## Components\\n- **Buttons:** Primary buttons use a solid Teal fill with white DM Sans Bold text. Secondary buttons use a \\\"Ghost\\\" style: a 1px Teal border and Teal text.\\n- **Data Grid (Cells):** The core component. Features IBM Plex Mono text, 12px height, with a light gray bottom-border (#F1F5F9).\\n- **Chips/Badges:** Small, 2px rounded corners. Use light-tinted backgrounds (e.g., light coral background with dark coral text) for status indicators.\\n- **Input Fields:** Minimalist. White background, 1px border. On focus, the border transitions to Primary Teal with a subtle 2px outer glow.\\n- **Cards:** White surfaces with **p-6 padding**, rounded-xl corners, and a `backdrop-blur` effect when positioned over colored background gradients or map views.\\n- **Schema Visualizer:** Uses \\\"Nodes\\\" with 8px rounding, connected by 1px Primary Teal lines, utilizing the same glassmorphic surface treatment.\",\"theme\":{\"colorMode\":\"LIGHT\",\"font\":\"DM_SANS\",\"roundness\":\"ROUND_EIGHT\",\"customColor\":\"#0d9488\",\"headlineFont\":\"DM_SANS\",\"bodyFont\":\"DM_SANS\",\"namedColors\":{\"background\":\"#f8f9ff\",\"error\":\"#ba1a1a\",\"error_container\":\"#ffdad6\",\"inverse_on_surface\":\"#eaf1ff\",\"inverse_primary\":\"#6bd8cb\",\"inverse_surface\":\"#213145\",\"on_background\":\"#0b1c30\",\"on_error\":\"#ffffff\",\"on_error_container\":\"#93000a\",\"on_primary\":\"#ffffff\",\"on_primary_container\":\"#f4fffc\",\"on_primary_fixed\":\"#00201d\",\"on_primary_fixed_variant\":\"#005049\",\"on_secondary\":\"#ffffff\",\"on_secondary_container\":\"#5c2400\",\"on_secondary_fixed\":\"#341100\",\"on_secondary_fixed_variant\":\"#783200\",\"on_surface\":\"#0b1c30\",\"on_surface_variant\":\"#3d4947\",\"on_tertiary\":\"#ffffff\",\"on_tertiary_container\":\"#fffbff\",\"on_tertiary_fixed\":\"#07006c\",\"on_tertiary_fixed_variant\":\"#2f2ebe\",\"outline\":\"#6d7a77\",\"outline_variant\":\"#bcc9c6\",\"primary\":\"#00685f\",\"primary_container\":\"#008378\",\"primary_fixed\":\"#89f5e7\",\"primary_fixed_dim\":\"#6bd8cb\",\"secondary\":\"#9d4300\",\"secondary_container\":\"#fd761a\",\"secondary_fixed\":\"#ffdbca\",\"secondary_fixed_dim\":\"#ffb690\",\"surface\":\"#f8f9ff\",\"surface_bright\":\"#f8f9ff\",\"surface_container\":\"#e5eeff\",\"surface_container_high\":\"#dce9ff\",\"surface_container_highest\":\"#d3e4fe\",\"surface_container_low\":\"#eff4ff\",\"surface_container_lowest\":\"#ffffff\",\"surface_dim\":\"#cbdbf5\",\"surface_tint\":\"#006a61\",\"surface_variant\":\"#d3e4fe\",\"tertiary\":\"#4648d4\",\"tertiary_container\":\"#6063ee\",\"tertiary_fixed\":\"#e1e0ff\",\"tertiary_fixed_dim\":\"#c0c1ff\"},\"designMd\":\"---\\nname: GridForge Internal Design System\\ncolors:\\n  surface: '#f8f9ff'\\n  surface-dim: '#cbdbf5'\\n  surface-bright: '#f8f9ff'\\n  surface-container-lowest: '#ffffff'\\n  surface-container-low: '#eff4ff'\\n  surface-container: '#e5eeff'\\n  surface-container-high: '#dce9ff'\\n  surface-container-highest: '#d3e4fe'\\n  on-surface: '#0b1c30'\\n  on-surface-variant: '#3d4947'\\n  inverse-surface: '#213145'\\n  inverse-on-surface: '#eaf1ff'\\n  outline: '#6d7a77'\\n  outline-variant: '#bcc9c6'\\n  surface-tint: '#006a61'\\n  primary: '#00685f'\\n  on-primary: '#ffffff'\\n  primary-container: '#008378'\\n  on-primary-container: '#f4fffc'\\n  inverse-primary: '#6bd8cb'\\n  secondary: '#9d4300'\\n  on-secondary: '#ffffff'\\n  secondary-container: '#fd761a'\\n  on-secondary-container: '#5c2400'\\n  tertiary: '#4648d4'\\n  on-tertiary: '#ffffff'\\n  tertiary-container: '#6063ee'\\n  on-tertiary-container: '#fffbff'\\n  error: '#ba1a1a'\\n  on-error: '#ffffff'\\n  error-container: '#ffdad6'\\n  on-error-container: '#93000a'\\n  primary-fixed: '#89f5e7'\\n  primary-fixed-dim: '#6bd8cb'\\n  on-primary-fixed: '#00201d'\\n  on-primary-fixed-variant: '#005049'\\n  secondary-fixed: '#ffdbca'\\n  secondary-fixed-dim: '#ffb690'\\n  on-secondary-fixed: '#341100'\\n  on-secondary-fixed-variant: '#783200'\\n  tertiary-fixed: '#e1e0ff'\\n  tertiary-fixed-dim: '#c0c1ff'\\n  on-tertiary-fixed: '#07006c'\\n  on-tertiary-fixed-variant: '#2f2ebe'\\n  background: '#f8f9ff'\\n  on-background: '#0b1c30'\\n  surface-variant: '#d3e4fe'\\ntypography:\\n  headline-lg:\\n    fontFamily: DM Sans\\n    fontSize: 30px\\n    fontWeight: '700'\\n    lineHeight: 38px\\n    letterSpacing: -0.02em\\n  headline-lg-mobile:\\n    fontFamily: DM Sans\\n    fontSize: 24px\\n    fontWeight: '700'\\n    lineHeight: 32px\\n    letterSpacing: -0.01em\\n  headline-md:\\n    fontFamily: DM Sans\\n    fontSize: 20px\\n    fontWeight: '600'\\n    lineHeight: 28px\\n  body-md:\\n    fontFamily: DM Sans\\n    fontSize: 14px\\n    fontWeight: '400'\\n    lineHeight: 20px\\n  body-sm:\\n    fontFamily: DM Sans\\n    fontSize: 13px\\n    fontWeight: '400'\\n    lineHeight: 18px\\n  data-mono:\\n    fontFamily: IBM Plex Mono\\n    fontSize: 13px\\n    fontWeight: '450'\\n    lineHeight: 16px\\n  label-caps:\\n    fontFamily: DM Sans\\n    fontSize: 11px\\n    fontWeight: '700'\\n    lineHeight: 14px\\n    letterSpacing: 0.05em\\nrounded:\\n  sm: 0.25rem\\n  DEFAULT: 0.5rem\\n  md: 0.75rem\\n  lg: 1rem\\n  xl: 1.5rem\\n  full: 9999px\\nspacing:\\n  container-padding: 1.5rem\\n  gutter: 1rem\\n  cell-padding-x: 0.75rem\\n  cell-padding-y: 0.5rem\\n  grid-columns: '12'\\n---\\n\\n## Brand & Style\\nThe design system is engineered for high-density data management, blending the rigor of relational databases with the intuitive flexibility of modern spreadsheets. The aesthetic, \\\"Spreadsheet-Chic,\\\" prioritizes information density and functional elegance to serve high-trust enterprise environments.\\n\\nThe style leverages **Light Glassmorphism** and **Minimalism**. By using translucent layers and precise geometry, the interface maintains a sense of depth without sacrificing performance or clarity. The emotional response is one of absolute control, architectural precision, and professional reliability. Every pixel is intentional, avoiding decorative \\\"fluff\\\" in favor of schema intelligence and structural clarity.\\n\\n## Colors\\nThis design system utilizes a sophisticated palette centered on **Teal (#0D9488)** as the primary brand anchor, representing stability and precision. **Coral (#F97316)** serves as a secondary accent for high-priority actions and data highlights.\\n\\nThe background is a crisp **Pearl White (#F8FAFC)**, providing a low-strain canvas for long-duration work. Data states are communicated through a functional neutral scale and semantic colors:\\n- **Drift/Leak Severity:** Represented by a spectrum from Indigo (systemic) to Red (critical).\\n- **Surface Transparency:** Surface cards use a pure White (#FFFFFF) with an 80-90% opacity alpha channel when overlaid, enabling the glassmorphic backdrop-blur effect.\\n\\n## Typography\\nThe typographic system creates a clear hierarchy between UI navigation and raw data. \\n\\n- **DM Sans** is the workhorse for all interface elements, headings, and labels, chosen for its modern, geometric clarity and professional tone.\\n- **IBM Plex Mono** is reserved strictly for data-specific content: Field IDs, SQL snippets, cell values in the grid, and schema definitions. This distinction ensures the user instantly recognizes \\\"system\\\" vs. \\\"user\\\" data.\\n\\nFor the Turkish-first requirement, specific attention is paid to the heights of ascenders and descenders to ensure diacritics (ğ, ş, ı, İ) do not collide at high-density line heights.\\n\\n## Layout & Spacing\\nThe layout follows a strict **12-column fluid grid** with a fixed **24px (1.5rem / p-6)** padding for main container units. \\n\\n- **Data Density:** Inside data grids, spacing tightens to a 4px baseline to maximize information per screen.\\n- **Breakpoints:** \\n  - **Desktop (1280px+):** Full 12-column visibility with persistent sidebars.\\n  - **Tablet (768px - 1279px):** 8-column grid, sidebars collapse to icons.\\n  - **Mobile (\\u003c767px):** 4-column grid, spreadsheet views utilize horizontal overflow scrolling for data integrity.\\n\\n## Elevation & Depth\\nDepth is established through **Tonal Layering** and **Glassmorphism** rather than traditional heavy shadows.\\n\\n- **Level 0 (Background):** Pearl White (#F8FAFC).\\n- **Level 1 (Cards/Surfaces):** White (#FFFFFF) with a 1px border (#E2E8F0) and a subtle `backdrop-filter: blur(12px)`.\\n- **Level 2 (Dropdowns/Modals):** Increased blur (20px) and a soft, wide ambient shadow (0px 10px 25px -5px rgba(0,0,0,0.05)) to separate active interactive layers from the grid.\\n- **Interaction:** Hovering over grid rows or interactive cards triggers a `duration-200` transition, slightly increasing the border-color contrast to Primary Teal.\\n\\n## Shapes\\nThe shape language is \\\"Calculated Softness.\\\" While the system is professional, 12px (**rounded-xl**) corners on major surface cards prevent the UI from feeling dated or overly \\\"Windows 95-brutalist.\\\"\\n\\nSmaller components like input fields and buttons utilize 8px (**rounded-lg**) to maintain a tighter, more functional appearance. Data cells remain sharp (0px) or slightly rounded (2px) to ensure grid lines remain perfectly vertical/horizontal for readability.\\n\\n## Components\\n- **Buttons:** Primary buttons use a solid Teal fill with white DM Sans Bold text. Secondary buttons use a \\\"Ghost\\\" style: a 1px Teal border and Teal text.\\n- **Data Grid (Cells):** The core component. Features IBM Plex Mono text, 12px height, with a light gray bottom-border (#F1F5F9).\\n- **Chips/Badges:** Small, 2px rounded corners. Use light-tinted backgrounds (e.g., light coral background with dark coral text) for status indicators.\\n- **Input Fields:** Minimalist. White background, 1px border. On focus, the border transitions to Primary Teal with a subtle 2px outer glow.\\n- **Cards:** White surfaces with **p-6 padding**, rounded-xl corners, and a `backdrop-blur` effect when positioned over colored background gradients or map views.\\n- **Schema Visualizer:** Uses \\\"Nodes\\\" with 8px rounding, connected by 1px Primary Teal lines, utilizing the same glassmorphic surface treatment.\",\"colorVariant\":\"FIDELITY\",\"overridePrimaryColor\":\"#0d9488\",\"overrideSecondaryColor\":\"#f97316\",\"overrideTertiaryColor\":\"#6366f1\",\"overrideNeutralColor\":\"#64748b\",\"spacingScale\":2,\"typography\":{\"body-md\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"14px\",\"fontWeight\":\"400\",\"lineHeight\":\"20px\"},\"body-sm\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"13px\",\"fontWeight\":\"400\",\"lineHeight\":\"18px\"},\"data-mono\":{\"fontFamily\":\"IBM Plex Mono\",\"fontSize\":\"13px\",\"fontWeight\":\"450\",\"lineHeight\":\"16px\"},\"headline-lg\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"30px\",\"fontWeight\":\"700\",\"lineHeight\":\"38px\",\"letterSpacing\":\"-0.02em\"},\"headline-lg-mobile\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"24px\",\"fontWeight\":\"700\",\"lineHeight\":\"32px\",\"letterSpacing\":\"-0.01em\"},\"headline-md\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"20px\",\"fontWeight\":\"600\",\"lineHeight\":\"28px\"},\"label-caps\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"11px\",\"fontWeight\":\"700\",\"lineHeight\":\"14px\",\"letterSpacing\":\"0.05em\"}},\"spacing\":{\"cell-padding-x\":\"0.75rem\",\"cell-padding-y\":\"0.5rem\",\"container-padding\":\"1.5rem\",\"grid-columns\":\"12\",\"gutter\":\"1rem\"},\"headlineFontFamily\":\"Dm Sans\",\"bodyFontFamily\":\"Dm Sans\",\"labelFontFamily\":\"ibmPlexMono\"}},\"version\":\"1\"}}],\"theme\":{}}},{\"text\":\"I have designed the GridForge platform with a premium, high-density SaaS aesthetic centered on its three core functional mutations. The system uses a 'pearl white' glassmorphic theme (#F8FAFC) with teal (#0D9488) and coral (#F97316) accents to denote system health and severity.\\n\\n**Key Deliverables:**\\n\\n1.  **Main Workspace (GridForge — Main Workspace):** A spreadsheet-centric environment featuring a schema-aware grid. It includes the **Field Inspector** slide-out drawer, which provides real-time formula dependency analysis and schema drift auto-resolve suggestions. Note the Turkish-first labels like *Yeni Tablo* and *Şema Drifti*.\\n2.  **Metrics Dashboard (GridForge — Metrics Dashboard):** Focused on system integrity, this page showcases the **Formula Dependency Heatmap** (grid-cols-12) and table-level recovery scores. The layout leverages crisp IBM Plex Mono for data-heavy strings and DM Sans for UI clarity.\\n3.  **Team Settings (GridForge — Team Settings):** A clean, enterprise-grade management interface for role assignments, API key matrices, and billing status, maintaining the strict **p-6 padding** and **rounded-xl** border radius established in the design system.\\n\\nThe typography scale and color palette have been applied via the **GridForge Internal Design System ([Design_System])** to ensure consistency across all operational views.\\n\\nHow would you like to refine the schema drift rule engine or the visual density of the heatmap?\"},{\"suggestion\":\"Show the View Blast Radius radial graph\"},{\"suggestion\":\"Switch the dashboard to dark mode\"},{\"suggestion\":\"Add more linked-record mismatch indicators to the grid\"}]}",
+        "type": "text"
+      }
+    ],
+    "structuredContent": {
+      "outputComponents": [
+        {
+          "designSystem": {
+            "designSystem": {
+              "displayName": "GridForge Internal Design System",
+              "styleGuidelines": "## Brand & Style\nThe design system is engineered for high-density data management, blending the rigor of relational databases with the intuitive flexibility of modern spreadsheets. The aesthetic, \"Spreadsheet-Chic,\" prioritizes information density and functional elegance to serve high-trust enterprise environments.\n\nThe style leverages **Light Glassmorphism** and **Minimalism**. By using translucent layers and precise geometry, the interface maintains a sense of depth without sacrificing performance or clarity. The emotional response is one of absolute control, architectural precision, and professional reliability. Every pixel is intentional, avoiding decorative \"fluff\" in favor of schema intelligence and structural clarity.\n\n## Layout & Spacing\nThe layout follows a strict **12-column fluid grid** with a fixed **24px (1.5rem / p-6)** padding for main container units. \n\n- **Data Density:** Inside data grids, spacing tightens to a 4px baseline to maximize information per screen.\n- **Breakpoints:** \n  - **Desktop (1280px+):** Full 12-column visibility with persistent sidebars.\n  - **Tablet (768px - 1279px):** 8-column grid, sidebars collapse to icons.\n  - **Mobile (<767px):** 4-column grid, spreadsheet views utilize horizontal overflow scrolling for data integrity.\n\n## Elevation & Depth\nDepth is established through **Tonal Layering** and **Glassmorphism** rather than traditional heavy shadows.\n\n- **Level 0 (Background):** Pearl White (#F8FAFC).\n- **Level 1 (Cards/Surfaces):** White (#FFFFFF) with a 1px border (#E2E8F0) and a subtle `backdrop-filter: blur(12px)`.\n- **Level 2 (Dropdowns/Modals):** Increased blur (20px) and a soft, wide ambient shadow (0px 10px 25px -5px rgba(0,0,0,0.05)) to separate active interactive layers from the grid.\n- **Interaction:** Hovering over grid rows or interactive cards triggers a `duration-200` transition, slightly increasing the border-color contrast to Primary Teal.\n\n## Components\n- **Buttons:** Primary buttons use a solid Teal fill with white DM Sans Bold text. Secondary buttons use a \"Ghost\" style: a 1px Teal border and Teal text.\n- **Data Grid (Cells):** The core component. Features IBM Plex Mono text, 12px height, with a light gray bottom-border (#F1F5F9).\n- **Chips/Badges:** Small, 2px rounded corners. Use light-tinted backgrounds (e.g., light coral background with dark coral text) for status indicators.\n- **Input Fields:** Minimalist. White background, 1px border. On focus, the border transitions to Primary Teal with a subtle 2px outer glow.\n- **Cards:** White surfaces with **p-6 padding**, rounded-xl corners, and a `backdrop-blur` effect when positioned over colored background gradients or map views.\n- **Schema Visualizer:** Uses \"Nodes\" with 8px rounding, connected by 1px Primary Teal lines, utilizing the same glassmorphic surface treatment.",
+              "theme": {
+                "bodyFont": "DM_SANS",
+                "bodyFontFamily": "Dm Sans",
+                "colorMode": "LIGHT",
+                "colorVariant": "FIDELITY",
+                "customColor": "#0d9488",
+                "designMd": "---\nname: GridForge Internal Design System\ncolors:\n  surface: '#f8f9ff'\n  surface-dim: '#cbdbf5'\n  surface-bright: '#f8f9ff'\n  surface-container-lowest: '#ffffff'\n  surface-container-low: '#eff4ff'\n  surface-container: '#e5eeff'\n  surface-container-high: '#dce9ff'\n  surface-container-highest: '#d3e4fe'\n  on-surface: '#0b1c30'\n  on-surface-variant: '#3d4947'\n  inverse-surface: '#213145'\n  inverse-on-surface: '#eaf1ff'\n  outline: '#6d7a77'\n  outline-variant: '#bcc9c6'\n  surface-tint: '#006a61'\n  primary: '#00685f'\n  on-primary: '#ffffff'\n  primary-container: '#008378'\n  on-primary-container: '#f4fffc'\n  inverse-primary: '#6bd8cb'\n  secondary: '#9d4300'\n  on-secondary: '#ffffff'\n  secondary-container: '#fd761a'\n  on-secondary-container: '#5c2400'\n  tertiary: '#4648d4'\n  on-tertiary: '#ffffff'\n  tertiary-container: '#6063ee'\n  on-tertiary-container: '#fffbff'\n  error: '#ba1a1a'\n  on-error: '#ffffff'\n  error-container: '#ffdad6'\n  on-error-container: '#93000a'\n  primary-fixed: '#89f5e7'\n  primary-fixed-dim: '#6bd8cb'\n  on-primary-fixed: '#00201d'\n  on-primary-fixed-variant: '#005049'\n  secondary-fixed: '#ffdbca'\n  secondary-fixed-dim: '#ffb690'\n  on-secondary-fixed: '#341100'\n  on-secondary-fixed-variant: '#783200'\n  tertiary-fixed: '#e1e0ff'\n  tertiary-fixed-dim: '#c0c1ff'\n  on-tertiary-fixed: '#07006c'\n  on-tertiary-fixed-variant: '#2f2ebe'\n  background: '#f8f9ff'\n  on-background: '#0b1c30'\n  surface-variant: '#d3e4fe'\ntypography:\n  headline-lg:\n    fontFamily: DM Sans\n    fontSize: 30px\n    fontWeight: '700'\n    lineHeight: 38px\n    letterSpacing: -0.02em\n  headline-lg-mobile:\n    fontFamily: DM Sans\n    fontSize: 24px\n    fontWeight: '700'\n    lineHeight: 32px\n    letterSpacing: -0.01em\n  headline-md:\n    fontFamily: DM Sans\n    fontSize: 20px\n    fontWeight: '600'\n    lineHeight: 28px\n  body-md:\n    fontFamily: DM Sans\n    fontSize: 14px\n    fontWeight: '400'\n    lineHeight: 20px\n  body-sm:\n    fontFamily: DM Sans\n    fontSize: 13px\n    fontWeight: '400'\n    lineHeight: 18px\n  data-mono:\n    fontFamily: IBM Plex Mono\n    fontSize: 13px\n    fontWeight: '450'\n    lineHeight: 16px\n  label-caps:\n    fontFamily: DM Sans\n    fontSize: 11px\n    fontWeight: '700'\n    lineHeight: 14px\n    letterSpacing: 0.05em\nrounded:\n  sm: 0.25rem\n  DEFAULT: 0.5rem\n  md: 0.75rem\n  lg: 1rem\n  xl: 1.5rem\n  full: 9999px\nspacing:\n  container-padding: 1.5rem\n  gutter: 1rem\n  cell-padding-x: 0.75rem\n  cell-padding-y: 0.5rem\n  grid-columns: '12'\n---\n\n## Brand & Style\nThe design system is engineered for high-density data management, blending the rigor of relational databases with the intuitive flexibility of modern spreadsheets. The aesthetic, \"Spreadsheet-Chic,\" prioritizes information density and functional elegance to serve high-trust enterprise environments.\n\nThe style leverages **Light Glassmorphism** and **Minimalism**. By using translucent layers and precise geometry, the interface maintains a sense of depth without sacrificing performance or clarity. The emotional response is one of absolute control, architectural precision, and professional reliability. Every pixel is intentional, avoiding decorative \"fluff\" in favor of schema intelligence and structural clarity.\n\n## Colors\nThis design system utilizes a sophisticated palette centered on **Teal (#0D9488)** as the primary brand anchor, representing stability and precision. **Coral (#F97316)** serves as a secondary accent for high-priority actions and data highlights.\n\nThe background is a crisp **Pearl White (#F8FAFC)**, providing a low-strain canvas for long-duration work. Data states are communicated through a functional neutral scale and semantic colors:\n- **Drift/Leak Severity:** Represented by a spectrum from Indigo (systemic) to Red (critical).\n- **Surface Transparency:** Surface cards use a pure White (#FFFFFF) with an 80-90% opacity alpha channel when overlaid, enabling the glassmorphic backdrop-blur effect.\n\n## Typography\nThe typographic system creates a clear hierarchy between UI navigation and raw data. \n\n- **DM Sans** is the workhorse for all interface elements, headings, and labels, chosen for its modern, geometric clarity and professional tone.\n- **IBM Plex Mono** is reserved strictly for data-specific content: Field IDs, SQL snippets, cell values in the grid, and schema definitions. This distinction ensures the user instantly recognizes \"system\" vs. \"user\" data.\n\nFor the Turkish-first requirement, specific attention is paid to the heights of ascenders and descenders to ensure diacritics (ğ, ş, ı, İ) do not collide at high-density line heights.\n\n## Layout & Spacing\nThe layout follows a strict **12-column fluid grid** with a fixed **24px (1.5rem / p-6)** padding for main container units. \n\n- **Data Density:** Inside data grids, spacing tightens to a 4px baseline to maximize information per screen.\n- **Breakpoints:** \n  - **Desktop (1280px+):** Full 12-column visibility with persistent sidebars.\n  - **Tablet (768px - 1279px):** 8-column grid, sidebars collapse to icons.\n  - **Mobile (<767px):** 4-column grid, spreadsheet views utilize horizontal overflow scrolling for data integrity.\n\n## Elevation & Depth\nDepth is established through **Tonal Layering** and **Glassmorphism** rather than traditional heavy shadows.\n\n- **Level 0 (Background):** Pearl White (#F8FAFC).\n- **Level 1 (Cards/Surfaces):** White (#FFFFFF) with a 1px border (#E2E8F0) and a subtle `backdrop-filter: blur(12px)`.\n- **Level 2 (Dropdowns/Modals):** Increased blur (20px) and a soft, wide ambient shadow (0px 10px 25px -5px rgba(0,0,0,0.05)) to separate active interactive layers from the grid.\n- **Interaction:** Hovering over grid rows or interactive cards triggers a `duration-200` transition, slightly increasing the border-color contrast to Primary Teal.\n\n## Shapes\nThe shape language is \"Calculated Softness.\" While the system is professional, 12px (**rounded-xl**) corners on major surface cards prevent the UI from feeling dated or overly \"Windows 95-brutalist.\"\n\nSmaller components like input fields and buttons utilize 8px (**rounded-lg**) to maintain a tighter, more functional appearance. Data cells remain sharp (0px) or slightly rounded (2px) to ensure grid lines remain perfectly vertical/horizontal for readability.\n\n## Components\n- **Buttons:** Primary buttons use a solid Teal fill with white DM Sans Bold text. Secondary buttons use a \"Ghost\" style: a 1px Teal border and Teal text.\n- **Data Grid (Cells):** The core component. Features IBM Plex Mono text, 12px height, with a light gray bottom-border (#F1F5F9).\n- **Chips/Badges:** Small, 2px rounded corners. Use light-tinted backgrounds (e.g., light coral background with dark coral text) for status indicators.\n- **Input Fields:** Minimalist. White background, 1px border. On focus, the border transitions to Primary Teal with a subtle 2px outer glow.\n- **Cards:** White surfaces with **p-6 padding**, rounded-xl corners, and a `backdrop-blur` effect when positioned over colored background gradients or map views.\n- **Schema Visualizer:** Uses \"Nodes\" with 8px rounding, connected by 1px Primary Teal lines, utilizing the same glassmorphic surface treatment.",
+                "font": "DM_SANS",
+                "headlineFont": "DM_SANS",
+                "headlineFontFamily": "Dm Sans",
+                "labelFontFamily": "ibmPlexMono",
+                "namedColors": {
+                  "background": "#f8f9ff",
+                  "error": "#ba1a1a",
+                  "error_container": "#ffdad6",
+                  "inverse_on_surface": "#eaf1ff",
+                  "inverse_primary": "#6bd8cb",
+                  "inverse_surface": "#213145",
+                  "on_background": "#0b1c30",
+                  "on_error": "#ffffff",
+                  "on_error_container": "#93000a",
+                  "on_primary": "#ffffff",
+                  "on_primary_container": "#f4fffc",
+                  "on_primary_fixed": "#00201d",
+                  "on_primary_fixed_variant": "#005049",
+                  "on_secondary": "#ffffff",
+                  "on_secondary_container": "#5c2400",
+                  "on_secondary_fixed": "#341100",
+                  "on_secondary_fixed_variant": "#783200",
+                  "on_surface": "#0b1c30",
+                  "on_surface_variant": "#3d4947",
+                  "on_tertiary": "#ffffff",
+                  "on_tertiary_container": "#fffbff",
+                  "on_tertiary_fixed": "#07006c",
+                  "on_tertiary_fixed_variant": "#2f2ebe",
+                  "outline": "#6d7a77",
+                  "outline_variant": "#bcc9c6",
+                  "primary": "#00685f",
+                  "primary_container": "#008378",
+                  "primary_fixed": "#89f5e7",
+                  "primary_fixed_dim": "#6bd8cb",
+                  "secondary": "#9d4300",
+                  "secondary_container": "#fd761a",
+                  "secondary_fixed": "#ffdbca",
+                  "secondary_fixed_dim": "#ffb690",
+                  "surface": "#f8f9ff",
+                  "surface_bright": "#f8f9ff",
+                  "surface_container": "#e5eeff",
+                  "surface_container_high": "#dce9ff",
+                  "surface_container_highest": "#d3e4fe",
+                  "surface_container_low": "#eff4ff",
+                  "surface_container_lowest": "#ffffff",
+                  "surface_dim": "#cbdbf5",
+                  "surface_tint": "#006a61",
+                  "surface_variant": "#d3e4fe",
+                  "tertiary": "#4648d4",
+                  "tertiary_container": "#6063ee",
+                  "tertiary_fixed": "#e1e0ff",
+                  "tertiary_fixed_dim": "#c0c1ff"
+                },
+                "overrideNeutralColor": "#64748b",
+                "overridePrimaryColor": "#0d9488",
+                "overrideSecondaryColor": "#f97316",
+                "overrideTertiaryColor": "#6366f1",
+                "roundness": "ROUND_EIGHT",
+                "spacing": {
+                  "cell-padding-x": "0.75rem",
+                  "cell-padding-y": "0.5rem",
+                  "container-padding": "1.5rem",
+                  "grid-columns": "12",
+                  "gutter": "1rem"
+                },
+                "spacingScale": 2,
+                "typography": {
+                  "body-md": {
+                    "fontFamily": "DM Sans",
+                    "fontSize": "14px",
+                    "fontWeight": "400",
+                    "lineHeight": "20px"
+                  },
+                  "body-sm": {
+                    "fontFamily": "DM Sans",
+                    "fontSize": "13px",
+                    "fontWeight": "400",
+                    "lineHeight": "18px"
+                  },
+                  "data-mono": {
+                    "fontFamily": "IBM Plex Mono",
+                    "fontSize": "13px",
+                    "fontWeight": "450",
+                    "lineHeight": "16px"
+                  },
+                  "headline-lg": {
+                    "fontFamily": "DM Sans",
+                    "fontSize": "30px",
+                    "fontWeight": "700",
+                    "letterSpacing": "-0.02em",
+                    "lineHeight": "38px"
+                  },
+                  "headline-lg-mobile": {
+                    "fontFamily": "DM Sans",
+                    "fontSize": "24px",
+                    "fontWeight": "700",
+                    "letterSpacing": "-0.01em",
+                    "lineHeight": "32px"
+                  },
+                  "headline-md": {
+                    "fontFamily": "DM Sans",
+                    "fontSize": "20px",
+                    "fontWeight": "600",
+                    "lineHeight": "28px"
+                  },
+                  "label-caps": {
+                    "fontFamily": "DM Sans",
+                    "fontSize": "11px",
+                    "fontWeight": "700",
+                    "letterSpacing": "0.05em",
+                    "lineHeight": "14px"
+                  }
+                }
+              }
+            },
+            "name": "assets/7cdaac8627ca4334b06cd18a216b43ef",
+            "version": "1"
+          }
+        },
+        {
+          "design": {
+            "screens": [
+              {
+                "designSystem": {
+                  "designSystem": {
+                    "displayName": "GridForge Internal Design System",
+                    "styleGuidelines": "## Brand & Style\nThe design system is engineered for high-density data management, blending the rigor of relational databases with the intuitive flexibility of modern spreadsheets. The aesthetic, \"Spreadsheet-Chic,\" prioritizes information density and functional elegance to serve high-trust enterprise environments.\n\nThe style leverages **Light Glassmorphism** and **Minimalism**. By using translucent layers and precise geometry, the interface maintains a sense of depth without sacrificing performance or clarity. The emotional response is one of absolute control, architectural precision, and professional reliability. Every pixel is intentional, avoiding decorative \"fluff\" in favor of schema intelligence and structural clarity.\n\n## Layout & Spacing\nThe layout follows a strict **12-column fluid grid** with a fixed **24px (1.5rem / p-6)** padding for main container units. \n\n- **Data Density:** Inside data grids, spacing tightens to a 4px baseline to maximize information per screen.\n- **Breakpoints:** \n  - **Desktop (1280px+):** Full 12-column visibility with persistent sidebars.\n  - **Tablet (768px - 1279px):** 8-column grid, sidebars collapse to icons.\n  - **Mobile (<767px):** 4-column grid, spreadsheet views utilize horizontal overflow scrolling for data integrity.\n\n## Elevation & Depth\nDepth is established through **Tonal Layering** and **Glassmorphism** rather than traditional heavy shadows.\n\n- **Level 0 (Background):** Pearl White (#F8FAFC).\n- **Level 1 (Cards/Surfaces):** White (#FFFFFF) with a 1px border (#E2E8F0) and a subtle `backdrop-filter: blur(12px)`.\n- **Level 2 (Dropdowns/Modals):** Increased blur (20px) and a soft, wide ambient shadow (0px 10px 25px -5px rgba(0,0,0,0.05)) to separate active interactive layers from the grid.\n- **Interaction:** Hovering over grid rows or interactive cards triggers a `duration-200` transition, slightly increasing the border-color contrast to Primary Teal.\n\n## Components\n- **Buttons:** Primary buttons use a solid Teal fill with white DM Sans Bold text. Secondary buttons use a \"Ghost\" style: a 1px Teal border and Teal text.\n- **Data Grid (Cells):** The core component. Features IBM Plex Mono text, 12px height, with a light gray bottom-border (#F1F5F9).\n- **Chips/Badges:** Small, 2px rounded corners. Use light-tinted backgrounds (e.g., light coral background with dark coral text) for status indicators.\n- **Input Fields:** Minimalist. White background, 1px border. On focus, the border transitions to Primary Teal with a subtle 2px outer glow.\n- **Cards:** White surfaces with **p-6 padding**, rounded-xl corners, and a `backdrop-blur` effect when positioned over colored background gradients or map views.\n- **Schema Visualizer:** Uses \"Nodes\" with 8px rounding, connected by 1px Primary Teal lines, utilizing the same glassmorphic surface treatment.",
+                    "theme": {
+                      "bodyFont": "DM_SANS",
+                      "bodyFontFamily": "Dm Sans",
+                      "colorMode": "LIGHT",
+                      "colorVariant": "FIDELITY",
+                      "customColor": "#0d9488",
+                      "designMd": "---\nname: GridForge Internal Design System\ncolors:\n  surface: '#f8f9ff'\n  surface-dim: '#cbdbf5'\n  surface-bright: '#f8f9ff'\n  surface-container-lowest: '#ffffff'\n  surface-container-low: '#eff4ff'\n  surface-container: '#e5eeff'\n  surface-container-high: '#dce9ff'\n  surface-container-highest: '#d3e4fe'\n  on-surface: '#0b1c30'\n  on-surface-variant: '#3d4947'\n  inverse-surface: '#213145'\n  inverse-on-surface: '#eaf1ff'\n  outline: '#6d7a77'\n  outline-variant: '#bcc9c6'\n  surface-tint: '#006a61'\n  primary: '#00685f'\n  on-primary: '#ffffff'\n  primary-container: '#008378'\n  on-primary-container: '#f4fffc'\n  inverse-primary: '#6bd8cb'\n  secondary: '#9d4300'\n  on-secondary: '#ffffff'\n  secondary-container: '#fd761a'\n  on-secondary-container: '#5c2400'\n  tertiary: '#4648d4'\n  on-tertiary: '#ffffff'\n  tertiary-container: '#6063ee'\n  on-tertiary-container: '#fffbff'\n  error: '#ba1a1a'\n  on-error: '#ffffff'\n  error-container: '#ffdad6'\n  on-error-container: '#93000a'\n  primary-fixed: '#89f5e7'\n  primary-fixed-dim: '#6bd8cb'\n  on-primary-fixed: '#00201d'\n  on-primary-fixed-variant: '#005049'\n  secondary-fixed: '#ffdbca'\n  secondary-fixed-dim: '#ffb690'\n  on-secondary-fixed: '#341100'\n  on-secondary-fixed-variant: '#783200'\n  tertiary-fixed: '#e1e0ff'\n  tertiary-fixed-dim: '#c0c1ff'\n  on-tertiary-fixed: '#07006c'\n  on-tertiary-fixed-variant: '#2f2ebe'\n  background: '#f8f9ff'\n  on-background: '#0b1c30'\n  surface-variant: '#d3e4fe'\ntypography:\n  headline-lg:\n    fontFamily: DM Sans\n    fontSize: 30px\n    fontWeight: '700'\n    lineHeight: 38px\n    letterSpacing: -0.02em\n  headline-lg-mobile:\n    fontFamily: DM Sans\n    fontSize: 24px\n    fontWeight: '700'\n    lineHeight: 32px\n    letterSpacing: -0.01em\n  headline-md:\n    fontFamily: DM Sans\n    fontSize: 20px\n    fontWeight: '600'\n    lineHeight: 28px\n  body-md:\n    fontFamily: DM Sans\n    fontSize: 14px\n    fontWeight: '400'\n    lineHeight: 20px\n  body-sm:\n    fontFamily: DM Sans\n    fontSize: 13px\n    fontWeight: '400'\n    lineHeight: 18px\n  data-mono:\n    fontFamily: IBM Plex Mono\n    fontSize: 13px\n    fontWeight: '450'\n    lineHeight: 16px\n  label-caps:\n    fontFamily: DM Sans\n    fontSize: 11px\n    fontWeight: '700'\n    lineHeight: 14px\n    letterSpacing: 0.05em\nrounded:\n  sm: 0.25rem\n  DEFAULT: 0.5rem\n  md: 0.75rem\n  lg: 1rem\n  xl: 1.5rem\n  full: 9999px\nspacing:\n  container-padding: 1.5rem\n  gutter: 1rem\n  cell-padding-x: 0.75rem\n  cell-padding-y: 0.5rem\n  grid-columns: '12'\n---\n\n## Brand & Style\nThe design system is engineered for high-density data management, blending the rigor of relational databases with the intuitive flexibility of modern spreadsheets. The aesthetic, \"Spreadsheet-Chic,\" prioritizes information density and functional elegance to serve high-trust enterprise environments.\n\nThe style leverages **Light Glassmorphism** and **Minimalism**. By using translucent layers and precise geometry, the interface maintains a sense of depth without sacrificing performance or clarity. The emotional response is one of absolute control, architectural precision, and professional reliability. Every pixel is intentional, avoiding decorative \"fluff\" in favor of schema intelligence and structural clarity.\n\n## Colors\nThis design system utilizes a sophisticated palette centered on **Teal (#0D9488)** as the primary brand anchor, representing stability and precision. **Coral (#F97316)** serves as a secondary accent for high-priority actions and data highlights.\n\nThe background is a crisp **Pearl White (#F8FAFC)**, providing a low-strain canvas for long-duration work. Data states are communicated through a functional neutral scale and semantic colors:\n- **Drift/Leak Severity:** Represented by a spectrum from Indigo (systemic) to Red (critical).\n- **Surface Transparency:** Surface cards use a pure White (#FFFFFF) with an 80-90% opacity alpha channel when overlaid, enabling the glassmorphic backdrop-blur effect.\n\n## Typography\nThe typographic system creates a clear hierarchy between UI navigation and raw data. \n\n- **DM Sans** is the workhorse for all interface elements, headings, and labels, chosen for its modern, geometric clarity and professional tone.\n- **IBM Plex Mono** is reserved strictly for data-specific content: Field IDs, SQL snippets, cell values in the grid, and schema definitions. This distinction ensures the user instantly recognizes \"system\" vs. \"user\" data.\n\nFor the Turkish-first requirement, specific attention is paid to the heights of ascenders and descenders to ensure diacritics (ğ, ş, ı, İ) do not collide at high-density line heights.\n\n## Layout & Spacing\nThe layout follows a strict **12-column fluid grid** with a fixed **24px (1.5rem / p-6)** padding for main container units. \n\n- **Data Density:** Inside data grids, spacing tightens to a 4px baseline to maximize information per screen.\n- **Breakpoints:** \n  - **Desktop (1280px+):** Full 12-column visibility with persistent sidebars.\n  - **Tablet (768px - 1279px):** 8-column grid, sidebars collapse to icons.\n  - **Mobile (<767px):** 4-column grid, spreadsheet views utilize horizontal overflow scrolling for data integrity.\n\n## Elevation & Depth\nDepth is established through **Tonal Layering** and **Glassmorphism** rather than traditional heavy shadows.\n\n- **Level 0 (Background):** Pearl White (#F8FAFC).\n- **Level 1 (Cards/Surfaces):** White (#FFFFFF) with a 1px border (#E2E8F0) and a subtle `backdrop-filter: blur(12px)`.\n- **Level 2 (Dropdowns/Modals):** Increased blur (20px) and a soft, wide ambient shadow (0px 10px 25px -5px rgba(0,0,0,0.05)) to separate active interactive layers from the grid.\n- **Interaction:** Hovering over grid rows or interactive cards triggers a `duration-200` transition, slightly increasing the border-color contrast to Primary Teal.\n\n## Shapes\nThe shape language is \"Calculated Softness.\" While the system is professional, 12px (**rounded-xl**) corners on major surface cards prevent the UI from feeling dated or overly \"Windows 95-brutalist.\"\n\nSmaller components like input fields and buttons utilize 8px (**rounded-lg**) to maintain a tighter, more functional appearance. Data cells remain sharp (0px) or slightly rounded (2px) to ensure grid lines remain perfectly vertical/horizontal for readability.\n\n## Components\n- **Buttons:** Primary buttons use a solid Teal fill with white DM Sans Bold text. Secondary buttons use a \"Ghost\" style: a 1px Teal border and Teal text.\n- **Data Grid (Cells):** The core component. Features IBM Plex Mono text, 12px height, with a light gray bottom-border (#F1F5F9).\n- **Chips/Badges:** Small, 2px rounded corners. Use light-tinted backgrounds (e.g., light coral background with dark coral text) for status indicators.\n- **Input Fields:** Minimalist. White background, 1px border. On focus, the border transitions to Primary Teal with a subtle 2px outer glow.\n- **Cards:** White surfaces with **p-6 padding**, rounded-xl corners, and a `backdrop-blur` effect when positioned over colored background gradients or map views.\n- **Schema Visualizer:** Uses \"Nodes\" with 8px rounding, connected by 1px Primary Teal lines, utilizing the same glassmorphic surface treatment.",
+                      "font": "DM_SANS",
+                      "headlineFont": "DM_SANS",
+                      "headlineFontFamily": "Dm Sans",
+                      "labelFontFamily": "ibmPlexMono",
+                      "namedColors": {
+                        "background": "#f8f9ff",
+                        "error": "#ba1a1a",
+                        "error_container": "#ffdad6",
+                        "inverse_on_surface": "#eaf1ff",
+                        "inverse_primary": "#6bd8cb",
+                        "inverse_surface": "#213145",
+                        "on_background": "#0b1c30",
+                        "on_error": "#ffffff",
+                        "on_error_container": "#93000a",
+                        "on_primary": "#ffffff",
+                        "on_primary_container": "#f4fffc",
+                        "on_primary_fixed": "#00201d",
+                        "on_primary_fixed_variant": "#005049",
+                        "on_secondary": "#ffffff",
+                        "on_secondary_container": "#5c2400",
+                        "on_secondary_fixed": "#341100",
+                        "on_secondary_fixed_variant": "#783200",
+                        "on_surface": "#0b1c30",
+                        "on_surface_variant": "#3d4947",
+                        "on_tertiary": "#ffffff",
+                        "on_tertiary_container": "#fffbff",
+                        "on_tertiary_fixed": "#07006c",
+                        "on_tertiary_fixed_variant": "#2f2ebe",
+                        "outline": "#6d7a77",
+                        "outline_variant": "#bcc9c6",
+                        "primary": "#00685f",
+                        "primary_container": "#008378",
+                        "primary_fixed": "#89f5e7",
+                        "primary_fixed_dim": "#6bd8cb",
+                        "secondary": "#9d4300",
+                        "secondary_container": "#fd761a",
+                        "secondary_fixed": "#ffdbca",
+                        "secondary_fixed_dim": "#ffb690",
+                        "surface": "#f8f9ff",
+                        "surface_bright": "#f8f9ff",
+                        "surface_container": "#e5eeff",
+                        "surface_container_high": "#dce9ff",
+                        "surface_container_highest": "#d3e4fe",
+                        "surface_container_low": "#eff4ff",
+                        "surface_container_lowest": "#ffffff",
+                        "surface_dim": "#cbdbf5",
+                        "surface_tint": "#006a61",
+                        "surface_variant": "#d3e4fe",
+                        "tertiary": "#4648d4",
+                        "tertiary_container": "#6063ee",
+                        "tertiary_fixed": "#e1e0ff",
+                        "tertiary_fixed_dim": "#c0c1ff"
+                      },
+                      "overrideNeutralColor": "#64748b",
+                      "overridePrimaryColor": "#0d9488",
+                      "overrideSecondaryColor": "#f97316",
+                      "overrideTertiaryColor": "#6366f1",
+                      "roundness": "ROUND_EIGHT",
+                      "spacing": {
+                        "cell-padding-x": "0.75rem",
+                        "cell-padding-y": "0.5rem",
+                        "container-padding": "1.5rem",
+                        "grid-columns": "12",
+                        "gutter": "1rem"
+                      },
+                      "spacingScale": 2,
+                      "typography": {
+                        "body-md": {
+                          "fontFamily": "DM Sans",
+                          "fontSize": "14px",
+                          "fontWeight": "400",
+                          "lineHeight": "20px"
+                        },
+                        "body-sm": {
+                          "fontFamily": "DM Sans",
+                          "fontSize": "13px",
+                          "fontWeight": "400",
+                          "lineHeight": "18px"
+                        },
+                        "data-mono": {
+                          "fontFamily": "IBM Plex Mono",
+                          "fontSize": "13px",
+                          "fontWeight": "450",
+                          "lineHeight": "16px"
+                        },
+                        "headline-lg": {
+                          "fontFamily": "DM Sans",
+                          "fontSize": "30px",
+                          "fontWeight": "700",
+                          "letterSpacing": "-0.02em",
+                          "lineHeight": "38px"
+                        },
+                        "headline-lg-mobile": {
+                          "fontFamily": "DM Sans",
+                          "fontSize": "24px",
+                          "fontWeight": "700",
+                          "letterSpacing": "-0.01em",
+                          "lineHeight": "32px"
+                        },
+                        "headline-md": {
+                          "fontFamily": "DM Sans",
+                          "fontSize": "20px",
+                          "fontWeight": "600",
+                          "lineHeight": "28px"
+                        },
+                        "label-caps": {
+                          "fontFamily": "DM Sans",
+                          "fontSize": "11px",
+                          "fontWeight": "700",
+                          "letterSpacing": "0.05em",
+                          "lineHeight": "14px"
+                        }
+                      }
+                    }
+                  },
+                  "name": "assets/7cdaac8627ca4334b06cd18a216b43ef",
+                  "version": "1"
+                },
+                "deviceType": "DESKTOP",
+                "generatedBy": "figaro_agent",
+                "height": "2048",
+                "htmlCode": {
+                  "downloadUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sXzgyNTdlMDQ4NmZkMjRhZWZhNThkZTU4ZjI3ZTg1YWU4EgsSBxCX08aC_BwYAZIBIwoKcHJvamVjdF9pZBIVQhM2Njg0NjUyMjg2MDUyNDMyNzg4&filename=&opi=96797242",
+                  "mimeType": "text/html",
+                  "name": "projects/6684652286052432788/files/62f64113e7834aa889d657d2bca3afef"
+                },
+                "id": "6742ae1268334ab7be4c6fa8182334fa",
+                "name": "projects/6684652286052432788/screens/6742ae1268334ab7be4c6fa8182334fa",
+                "prompt": "PAGE 1 — MAIN WORKSPACE: A high-density spreadsheet grid centered in the panel. Features:\n- Left sidebar with base/table navigation and a 'Schema Drift' inbox quick-access icon (showing a notification badge).\n- Right-side 'Field Inspector' slide-out drawer (open) showing formula dependency metadata and a 'Drift Rule' suggestion panel with p-6 padding.\n- Grid cells showing data, with some columns marked with 'drift severity' badges (coral) or 'linked-record mismatch' chips.\n- Pearl white background (#F8FAFC) with white glassmorphism cards.\n- Layout: grid-cols-12 where the grid takes the majority. \n- Turkish-first UI: Use Turkish labels for primary actions (e.g., 'Yeni Tablo', 'Şema Drifti').",
+                "screenMetadata": {
+                  "agentType": "PRO_AGENT",
+                  "status": "COMPLETE"
+                },
+                "screenType": "DESIGN",
+                "screenshot": {
+                  "downloadUrl": "https://lh3.googleusercontent.com/aida/AP1WRLs_mOMWqcz4f6USYzrcviqN9nIRHXcZ55QNLcSxfE4SgMNyJlFxZfgDma78Rq4G6KwwiC2B_-wrkYjgEAF-Ciuxtysq6vCkQLyeYS-eHURJpk0gOH9rs9ajIdyW_x0dGBaaiMO9N5Y4I44z1w1V-v-RM9vgqSf0VP9YN7fOGmVuGi4UKaS5imM6_GaPVn6VOw3WjfPsxdKELNeprwf9oL9q0v8uD-GMf8Vt1UDTcj91_s1pAGj8w6XjXg",
+                  "name": "projects/6684652286052432788/files/9bf2d60f08f444dea5654b0695fa7dd6"
+                },
+                "theme": {
+                  "bodyFont": "DM_SANS",
+                  "bodyFontFamily": "Dm Sans",
+                  "colorMode": "LIGHT",
+                  "colorVariant": "FIDELITY",
+                  "customColor": "#0d9488",
+                  "font": "DM_SANS",
+                  "headlineFont": "DM_SANS",
+                  "headlineFontFamily": "Dm Sans",
+                  "labelFontFamily": "ibmPlexMono",
+                  "namedColors": {
+                    "background": "#f8f9ff",
+                    "error": "#ba1a1a",
+                    "error_container": "#ffdad6",
+                    "inverse_on_surface": "#eaf1ff",
+                    "inverse_primary": "#6bd8cb",
+                    "inverse_surface": "#213145",
+                    "on_background": "#0b1c30",
+                    "on_error": "#ffffff",
+                    "on_error_container": "#93000a",
+                    "on_primary": "#ffffff",
+                    "on_primary_container": "#f4fffc",
+                    "on_primary_fixed": "#00201d",
+                    "on_primary_fixed_variant": "#005049",
+                    "on_secondary": "#ffffff",
+                    "on_secondary_container": "#5c2400",
+                    "on_secondary_fixed": "#341100",
+                    "on_secondary_fixed_variant": "#783200",
+                    "on_surface": "#0b1c30",
+                    "on_surface_variant": "#3d4947",
+                    "on_tertiary": "#ffffff",
+                    "on_tertiary_container": "#fffbff",
+                    "on_tertiary_fixed": "#07006c",
+                    "on_tertiary_fixed_variant": "#2f2ebe",
+                    "outline": "#6d7a77",
+                    "outline_variant": "#bcc9c6",
+                    "primary": "#00685f",
+                    "primary_container": "#008378",
+                    "primary_fixed": "#89f5e7",
+                    "primary_fixed_dim": "#6bd8cb",
+                    "secondary": "#9d4300",
+                    "secondary_container": "#fd761a",
+                    "secondary_fixed": "#ffdbca",
+                    "secondary_fixed_dim": "#ffb690",
+                    "surface": "#f8f9ff",
+                    "surface_bright": "#f8f9ff",
+                    "surface_container": "#e5eeff",
+                    "surface_container_high": "#dce9ff",
+                    "surface_container_highest": "#d3e4fe",
+                    "surface_container_low": "#eff4ff",
+                    "surface_container_lowest": "#ffffff",
+                    "surface_dim": "#cbdbf5",
+                    "surface_tint": "#006a61",
+                    "surface_variant": "#d3e4fe",
+                    "tertiary": "#4648d4",
+                    "tertiary_container": "#6063ee",
+                    "tertiary_fixed": "#e1e0ff",
+                    "tertiary_fixed_dim": "#c0c1ff"
+                  },
+                  "overrideNeutralColor": "#64748b",
+                  "overridePrimaryColor": "#0d9488",
+                  "overrideSecondaryColor": "#f97316",
+                  "overrideTertiaryColor": "#6366f1",
+                  "roundness": "ROUND_EIGHT",
+                  "spacing": {
+                    "cell-padding-x": "0.75rem",
+                    "cell-padding-y": "0.5rem",
+                    "container-padding": "1.5rem",
+                    "grid-columns": "12",
+                    "gutter": "1rem"
+                  },
+                  "spacingScale": 2,
+                  "typography": {
+                    "body-md": {
+                      "fontFamily": "DM Sans",
+                      "fontSize": "14px",
+                      "fontWeight": "400",
+                      "lineHeight": "20px"
+                    },
+                    "body-sm": {
+                      "fontFamily": "DM Sans",
+                      "fontSize": "13px",
+                      "fontWeight": "400",
+                      "lineHeight": "18px"
+                    },
+                    "data-mono": {
+                      "fontFamily": "IBM Plex Mono",
+                      "fontSize": "13px",
+                      "fontWeight": "450",
+                      "lineHeight": "16px"
+                    },
+                    "headline-lg": {
+                      "fontFamily": "DM Sans",
+                      "fontSize": "30px",
+                      "fontWeight": "700",
+                      "letterSpacing": "-0.02em",
+                      "lineHeight": "38px"
+                    },
+                    "headline-lg-mobile": {
+                      "fontFamily": "DM Sans",
+                      "fontSize": "24px",
+                      "fontWeight": "700",
+                      "letterSpacing": "-0.01em",
+                      "lineHeight": "32px"
+                    },
+                    "headline-md": {
+                      "fontFamily": "DM Sans",
+                      "fontSize": "20px",
+                      "fontWeight": "600",
+                      "lineHeight": "28px"
+                    },
+                    "label-caps": {
+                      "fontFamily": "DM Sans",
+                      "fontSize": "11px",
+                      "fontWeight": "700",
+                      "letterSpacing": "0.05em",
+                      "lineHeight": "14px"
+                    }
+                  }
+                },
+                "title": "GridForge — Main Workspace",
+                "width": "2560"
+              },
+              {
+                "designSystem": {
+                  "designSystem": {
+                    "displayName": "GridForge Internal Design System",
+                    "styleGuidelines": "## Brand & Style\nThe design system is engineered for high-density data management, blending the rigor of relational databases with the intuitive flexibility of modern spreadsheets. The aesthetic, \"Spreadsheet-Chic,\" prioritizes information density and functional elegance to serve high-trust enterprise environments.\n\nThe style leverages **Light Glassmorphism** and **Minimalism**. By using translucent layers and precise geometry, the interface maintains a sense of depth without sacrificing performance or clarity. The emotional response is one of absolute control, architectural precision, and professional reliability. Every pixel is intentional, avoiding decorative \"fluff\" in favor of schema intelligence and structural clarity.\n\n## Layout & Spacing\nThe layout follows a strict **12-column fluid grid** with a fixed **24px (1.5rem / p-6)** padding for main container units. \n\n- **Data Density:** Inside data grids, spacing tightens to a 4px baseline to maximize information per screen.\n- **Breakpoints:** \n  - **Desktop (1280px+):** Full 12-column visibility with persistent sidebars.\n  - **Tablet (768px - 1279px):** 8-column grid, sidebars collapse to icons.\n  - **Mobile (<767px):** 4-column grid, spreadsheet views utilize horizontal overflow scrolling for data integrity.\n\n## Elevation & Depth\nDepth is established through **Tonal Layering** and **Glassmorphism** rather than traditional heavy shadows.\n\n- **Level 0 (Background):** Pearl White (#F8FAFC).\n- **Level 1 (Cards/Surfaces):** White (#FFFFFF) with a 1px border (#E2E8F0) and a subtle `backdrop-filter: blur(12px)`.\n- **Level 2 (Dropdowns/Modals):** Increased blur (20px) and a soft, wide ambient shadow (0px 10px 25px -5px rgba(0,0,0,0.05)) to separate active interactive layers from the grid.\n- **Interaction:** Hovering over grid rows or interactive cards triggers a `duration-200` transition, slightly increasing the border-color contrast to Primary Teal.\n\n## Components\n- **Buttons:** Primary buttons use a solid Teal fill with white DM Sans Bold text. Secondary buttons use a \"Ghost\" style: a 1px Teal border and Teal text.\n- **Data Grid (Cells):** The core component. Features IBM Plex Mono text, 12px height, with a light gray bottom-border (#F1F5F9).\n- **Chips/Badges:** Small, 2px rounded corners. Use light-tinted backgrounds (e.g., light coral background with dark coral text) for status indicators.\n- **Input Fields:** Minimalist. White background, 1px border. On focus, the border transitions to Primary Teal with a subtle 2px outer glow.\n- **Cards:** White surfaces with **p-6 padding**, rounded-xl corners, and a `backdrop-blur` effect when positioned over colored background gradients or map views.\n- **Schema Visualizer:** Uses \"Nodes\" with 8px rounding, connected by 1px Primary Teal lines, utilizing the same glassmorphic surface treatment.",
+                    "theme": {
+                      "bodyFont": "DM_SANS",
+                      "bodyFontFamily": "Dm Sans",
+                      "colorMode": "LIGHT",
+                      "colorVariant": "FIDELITY",
+                      "customColor": "#0d9488",
+                      "designMd": "---\nname: GridForge Internal Design System\ncolors:\n  surface: '#f8f9ff'\n  surface-dim: '#cbdbf5'\n  surface-bright: '#f8f9ff'\n  surface-container-lowest: '#ffffff'\n  surface-container-low: '#eff4ff'\n  surface-container: '#e5eeff'\n  surface-container-high: '#dce9ff'\n  surface-container-highest: '#d3e4fe'\n  on-surface: '#0b1c30'\n  on-surface-variant: '#3d4947'\n  inverse-surface: '#213145'\n  inverse-on-surface: '#eaf1ff'\n  outline: '#6d7a77'\n  outline-variant: '#bcc9c6'\n  surface-tint: '#006a61'\n  primary: '#00685f'\n  on-primary: '#ffffff'\n  primary-container: '#008378'\n  on-primary-container: '#f4fffc'\n  inverse-primary: '#6bd8cb'\n  secondary: '#9d4300'\n  on-secondary: '#ffffff'\n  secondary-container: '#fd761a'\n  on-secondary-container: '#5c2400'\n  tertiary: '#4648d4'\n  on-tertiary: '#ffffff'\n  tertiary-container: '#6063ee'\n  on-tertiary-container: '#fffbff'\n  error: '#ba1a1a'\n  on-error: '#ffffff'\n  error-container: '#ffdad6'\n  on-error-container: '#93000a'\n  primary-fixed: '#89f5e7'\n  primary-fixed-dim: '#6bd8cb'\n  on-primary-fixed: '#00201d'\n  on-primary-fixed-variant: '#005049'\n  secondary-fixed: '#ffdbca'\n  secondary-fixed-dim: '#ffb690'\n  on-secondary-fixed: '#341100'\n  on-secondary-fixed-variant: '#783200'\n  tertiary-fixed: '#e1e0ff'\n  tertiary-fixed-dim: '#c0c1ff'\n  on-tertiary-fixed: '#07006c'\n  on-tertiary-fixed-variant: '#2f2ebe'\n  background: '#f8f9ff'\n  on-background: '#0b1c30'\n  surface-variant: '#d3e4fe'\ntypography:\n  headline-lg:\n    fontFamily: DM Sans\n    fontSize: 30px\n    fontWeight: '700'\n    lineHeight: 38px\n    letterSpacing: -0.02em\n  headline-lg-mobile:\n    fontFamily: DM Sans\n    fontSize: 24px\n    fontWeight: '700'\n    lineHeight: 32px\n    letterSpacing: -0.01em\n  headline-md:\n    fontFamily: DM Sans\n    fontSize: 20px\n    fontWeight: '600'\n    lineHeight: 28px\n  body-md:\n    fontFamily: DM Sans\n    fontSize: 14px\n    fontWeight: '400'\n    lineHeight: 20px\n  body-sm:\n    fontFamily: DM Sans\n    fontSize: 13px\n    fontWeight: '400'\n    lineHeight: 18px\n  data-mono:\n    fontFamily: IBM Plex Mono\n    fontSize: 13px\n    fontWeight: '450'\n    lineHeight: 16px\n  label-caps:\n    fontFamily: DM Sans\n    fontSize: 11px\n    fontWeight: '700'\n    lineHeight: 14px\n    letterSpacing: 0.05em\nrounded:\n  sm: 0.25rem\n  DEFAULT: 0.5rem\n  md: 0.75rem\n  lg: 1rem\n  xl: 1.5rem\n  full: 9999px\nspacing:\n  container-padding: 1.5rem\n  gutter: 1rem\n  cell-padding-x: 0.75rem\n  cell-padding-y: 0.5rem\n  grid-columns: '12'\n---\n\n## Brand & Style\nThe design system is engineered for high-density data management, blending the rigor of relational databases with the intuitive flexibility of modern spreadsheets. The aesthetic, \"Spreadsheet-Chic,\" prioritizes information density and functional elegance to serve high-trust enterprise environments.\n\nThe style leverages **Light Glassmorphism** and **Minimalism**. By using translucent layers and precise geometry, the interface maintains a sense of depth without sacrificing performance or clarity. The emotional response is one of absolute control, architectural precision, and professional reliability. Every pixel is intentional, avoiding decorative \"fluff\" in favor of schema intelligence and structural clarity.\n\n## Colors\nThis design system utilizes a sophisticated palette centered on **Teal (#0D9488)** as the primary brand anchor, representing stability and precision. **Coral (#F97316)** serves as a secondary accent for high-priority actions and data highlights.\n\nThe background is a crisp **Pearl White (#F8FAFC)**, providing a low-strain canvas for long-duration work. Data states are communicated through a functional neutral scale and semantic colors:\n- **Drift/Leak Severity:** Represented by a spectrum from Indigo (systemic) to Red (critical).\n- **Surface Transparency:** Surface cards use a pure White (#FFFFFF) with an 80-90% opacity alpha channel when overlaid, enabling the glassmorphic backdrop-blur effect.\n\n## Typography\nThe typographic system creates a clear hierarchy between UI navigation and raw data. \n\n- **DM Sans** is the workhorse for all interface elements, headings, and labels, chosen for its modern, geometric clarity and professional tone.\n- **IBM Plex Mono** is reserved strictly for data-specific content: Field IDs, SQL snippets, cell values in the grid, and schema definitions. This distinction ensures the user instantly recognizes \"system\" vs. \"user\" data.\n\nFor the Turkish-first requirement, specific attention is paid to the heights of ascenders and descenders to ensure diacritics (ğ, ş, ı, İ) do not collide at high-density line heights.\n\n## Layout & Spacing\nThe layout follows a strict **12-column fluid grid** with a fixed **24px (1.5rem / p-6)** padding for main container units. \n\n- **Data Density:** Inside data grids, spacing tightens to a 4px baseline to maximize information per screen.\n- **Breakpoints:** \n  - **Desktop (1280px+):** Full 12-column visibility with persistent sidebars.\n  - **Tablet (768px - 1279px):** 8-column grid, sidebars collapse to icons.\n  - **Mobile (<767px):** 4-column grid, spreadsheet views utilize horizontal overflow scrolling for data integrity.\n\n## Elevation & Depth\nDepth is established through **Tonal Layering** and **Glassmorphism** rather than traditional heavy shadows.\n\n- **Level 0 (Background):** Pearl White (#F8FAFC).\n- **Level 1 (Cards/Surfaces):** White (#FFFFFF) with a 1px border (#E2E8F0) and a subtle `backdrop-filter: blur(12px)`.\n- **Level 2 (Dropdowns/Modals):** Increased blur (20px) and a soft, wide ambient shadow (0px 10px 25px -5px rgba(0,0,0,0.05)) to separate active interactive layers from the grid.\n- **Interaction:** Hovering over grid rows or interactive cards triggers a `duration-200` transition, slightly increasing the border-color contrast to Primary Teal.\n\n## Shapes\nThe shape language is \"Calculated Softness.\" While the system is professional, 12px (**rounded-xl**) corners on major surface cards prevent the UI from feeling dated or overly \"Windows 95-brutalist.\"\n\nSmaller components like input fields and buttons utilize 8px (**rounded-lg**) to maintain a tighter, more functional appearance. Data cells remain sharp (0px) or slightly rounded (2px) to ensure grid lines remain perfectly vertical/horizontal for readability.\n\n## Components\n- **Buttons:** Primary buttons use a solid Teal fill with white DM Sans Bold text. Secondary buttons use a \"Ghost\" style: a 1px Teal border and Teal text.\n- **Data Grid (Cells):** The core component. Features IBM Plex Mono text, 12px height, with a light gray bottom-border (#F1F5F9).\n- **Chips/Badges:** Small, 2px rounded corners. Use light-tinted backgrounds (e.g., light coral background with dark coral text) for status indicators.\n- **Input Fields:** Minimalist. White background, 1px border. On focus, the border transitions to Primary Teal with a subtle 2px outer glow.\n- **Cards:** White surfaces with **p-6 padding**, rounded-xl corners, and a `backdrop-blur` effect when positioned over colored background gradients or map views.\n- **Schema Visualizer:** Uses \"Nodes\" with 8px rounding, connected by 1px Primary Teal lines, utilizing the same glassmorphic surface treatment.",
+                      "font": "DM_SANS",
+                      "headlineFont": "DM_SANS",
+                      "headlineFontFamily": "Dm Sans",
+                      "labelFontFamily": "ibmPlexMono",
+                      "namedColors": {
+                        "background": "#f8f9ff",
+                        "error": "#ba1a1a",
+                        "error_container": "#ffdad6",
+                        "inverse_on_surface": "#eaf1ff",
+                        "inverse_primary": "#6bd8cb",
+                        "inverse_surface": "#213145",
+                        "on_background": "#0b1c30",
+                        "on_error": "#ffffff",
+                        "on_error_container": "#93000a",
+                        "on_primary": "#ffffff",
+                        "on_primary_container": "#f4fffc",
+                        "on_primary_fixed": "#00201d",
+                        "on_primary_fixed_variant": "#005049",
+                        "on_secondary": "#ffffff",
+                        "on_secondary_container": "#5c2400",
+                        "on_secondary_fixed": "#341100",
+                        "on_secondary_fixed_variant": "#783200",
+                        "on_surface": "#0b1c30",
+                        "on_surface_variant": "#3d4947",
+                        "on_tertiary": "#ffffff",
+                        "on_tertiary_container": "#fffbff",
+                        "on_tertiary_fixed": "#07006c",
+                        "on_tertiary_fixed_variant": "#2f2ebe",
+                        "outline": "#6d7a77",
+                        "outline_variant": "#bcc9c6",
+                        "primary": "#00685f",
+                        "primary_container": "#008378",
+                        "primary_fixed": "#89f5e7",
+                        "primary_fixed_dim": "#6bd8cb",
+                        "secondary": "#9d4300",
+                        "secondary_container": "#fd761a",
+                        "secondary_fixed": "#ffdbca",
+                        "secondary_fixed_dim": "#ffb690",
+                        "surface": "#f8f9ff",
+                        "surface_bright": "#f8f9ff",
+                        "surface_container": "#e5eeff",
+                        "surface_container_high": "#dce9ff",
+                        "surface_container_highest": "#d3e4fe",
+                        "surface_container_low": "#eff4ff",
+                        "surface_container_lowest": "#ffffff",
+                        "surface_dim": "#cbdbf5",
+                        "surface_tint": "#006a61",
+                        "surface_variant": "#d3e4fe",
+                        "tertiary": "#4648d4",
+                        "tertiary_container": "#6063ee",
+                        "tertiary_fixed": "#e1e0ff",
+                        "tertiary_fixed_dim": "#c0c1ff"
+                      },
+                      "overrideNeutralColor": "#64748b",
+                      "overridePrimaryColor": "#0d9488",
+                      "overrideSecondaryColor": "#f97316",
+                      "overrideTertiaryColor": "#6366f1",
+                      "roundness": "ROUND_EIGHT",
+                      "spacing": {
+                        "cell-padding-x": "0.75rem",
+                        "cell-padding-y": "0.5rem",
+                        "container-padding": "1.5rem",
+                        "grid-columns": "12",
+                        "gutter": "1rem"
+                      },
+                      "spacingScale": 2,
+                      "typography": {
+                        "body-md": {
+                          "fontFamily": "DM Sans",
+                          "fontSize": "14px",
+                          "fontWeight": "400",
+                          "lineHeight": "20px"
+                        },
+                        "body-sm": {
+                          "fontFamily": "DM Sans",
+                          "fontSize": "13px",
+                          "fontWeight": "400",
+                          "lineHeight": "18px"
+                        },
+                        "data-mono": {
+                          "fontFamily": "IBM Plex Mono",
+                          "fontSize": "13px",
+                          "fontWeight": "450",
+                          "lineHeight": "16px"
+                        },
+                        "headline-lg": {
+                          "fontFamily": "DM Sans",
+                          "fontSize": "30px",
+                          "fontWeight": "700",
+                          "letterSpacing": "-0.02em",
+                          "lineHeight": "38px"
+                        },
+                        "headline-lg-mobile": {
+                          "fontFamily": "DM Sans",
+                          "fontSize": "24px",
+                          "fontWeight": "700",
+                          "letterSpacing": "-0.01em",
+                          "lineHeight": "32px"
+                        },
+                        "headline-md": {
+                          "fontFamily": "DM Sans",
+                          "fontSize": "20px",
+                          "fontWeight": "600",
+                          "lineHeight": "28px"
+                        },
+                        "label-caps": {
+                          "fontFamily": "DM Sans",
+                          "fontSize": "11px",
+                          "fontWeight": "700",
+                          "letterSpacing": "0.05em",
+                          "lineHeight": "14px"
+                        }
+                      }
+                    }
+                  },
+                  "name": "assets/7cdaac8627ca4334b06cd18a216b43ef",
+                  "version": "1"
+                },
+                "deviceType": "DESKTOP",
+                "generatedBy": "figaro_agent",
+                "height": "2048",
+                "htmlCode": {
+                  "downloadUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sX2JkYzE2ZTdiM2JiNDQyZDlhMWMzMDllZGEzM2UzYjI3EgsSBxCX08aC_BwYAZIBIwoKcHJvamVjdF9pZBIVQhM2Njg0NjUyMjg2MDUyNDMyNzg4&filename=&opi=96797242",
+                  "mimeType": "text/html",
+                  "name": "projects/6684652286052432788/files/6f29b31268ee494580e2ee75ddeb0071"
+                },
+                "id": "984da769756442239d7bc6b9c6771bc1",
+                "name": "projects/6684652286052432788/screens/984da769756442239d7bc6b9c6771bc1",
+                "prompt": "PAGE 3 — TEAM SETTINGS: Enterprise management panel. Features:\n- Role assignment tables with crisp typography and p-6 padding.\n- Billing status panel with clear 'Enterprise' branding.\n- API Key matrices using IBM Plex Mono for the keys.\n- User management list with status indicators and permission toggles.\n- Glassmorphism surfaces and white backdrop-blurred cards.\n- Subtle dark/light mode toggle in the corner.",
+                "screenMetadata": {
+                  "agentType": "PRO_AGENT",
+                  "status": "COMPLETE"
+                },
+                "screenType": "DESIGN",
+                "screenshot": {
+                  "downloadUrl": "https://lh3.googleusercontent.com/aida/AP1WRLv_C9byLhaaSwNl1pFR5_LY6l4DjLQyGhyNdVNj07tNq2n7dF5LyKXgv5A-KRBK7zurR72Ylr_T564A6gcDqG5DnKIhQ2uI5nchfSa9mUnZmtmMUPXcrLXQlFERNi8pzyfO2d9pGxuMTHVfsc8NTy6zJPLZHUuDd852M5SRqMcdeRSJlFyZ7w7VjlMSfKG8hYsHUHuwmvxI1lzfTXN16zagd4n8RDcIGyJBMQOlLE0MuHcIgnnPWw0nhSQ",
+                  "name": "projects/6684652286052432788/files/0d4d8a58cea64215b3f97362a9a038d1"
+                },
+                "theme": {
+                  "bodyFont": "DM_SANS",
+                  "bodyFontFamily": "Dm Sans",
+                  "colorMode": "LIGHT",
+                  "colorVariant": "FIDELITY",
+                  "customColor": "#0d9488",
+                  "font": "DM_SANS",
+                  "headlineFont": "DM_SANS",
+                  "headlineFontFamily": "Dm Sans",
+                  "labelFontFamily": "ibmPlexMono",
+                  "namedColors": {
+                    "background": "#f8f9ff",
+                    "error": "#ba1a1a",
+                    "error_container": "#ffdad6",
+                    "inverse_on_surface": "#eaf1ff",
+                    "inverse_primary": "#6bd8cb",
+                    "inverse_surface": "#213145",
+                    "on_background": "#0b1c30",
+                    "on_error": "#ffffff",
+                    "on_error_container": "#93000a",
+                    "on_primary": "#ffffff",
+                    "on_primary_container": "#f4fffc",
+                    "on_primary_fixed": "#00201d",
+                    "on_primary_fixed_variant": "#005049",
+                    "on_secondary": "#ffffff",
+                    "on_secondary_container": "#5c2400",
+                    "on_secondary_fixed": "#341100",
+                    "on_secondary_fixed_variant": "#783200",
+                    "on_surface": "#0b1c30",
+                    "on_surface_variant": "#3d4947",
+                    "on_tertiary": "#ffffff",
+                    "on_tertiary_container": "#fffbff",
+                    "on_tertiary_fixed": "#07006c",
+                    "on_tertiary_fixed_variant": "#2f2ebe",
+                    "outline": "#6d7a77",
+                    "outline_variant": "#bcc9c6",
+                    "primary": "#00685f",
+                    "primary_container": "#008378",
+                    "primary_fixed": "#89f5e7",
+                    "primary_fixed_dim": "#6bd8cb",
+                    "secondary": "#9d4300",
+                    "secondary_container": "#fd761a",
+                    "secondary_fixed": "#ffdbca",
+                    "secondary_fixed_dim": "#ffb690",
+                    "surface": "#f8f9ff",
+                    "surface_bright": "#f8f9ff",
+                    "surface_container": "#e5eeff",
+                    "surface_container_high": "#dce9ff",
+                    "surface_container_highest": "#d3e4fe",
+                    "surface_container_low": "#eff4ff",
+                    "surface_container_lowest": "#ffffff",
+                    "surface_dim": "#cbdbf5",
+                    "surface_tint": "#006a61",
+                    "surface_variant": "#d3e4fe",
+                    "tertiary": "#4648d4",
+                    "tertiary_container": "#6063ee",
+                    "tertiary_fixed": "#e1e0ff",
+                    "tertiary_fixed_dim": "#c0c1ff"
+                  },
+                  "overrideNeutralColor": "#64748b",
+                  "overridePrimaryColor": "#0d9488",
+                  "overrideSecondaryColor": "#f97316",
+                  "overrideTertiaryColor": "#6366f1",
+                  "roundness": "ROUND_EIGHT",
+                  "spacing": {
+                    "cell-padding-x": "0.75rem",
+                    "cell-padding-y": "0.5rem",
+                    "container-padding": "1.5rem",
+                    "grid-columns": "12",
+                    "gutter": "1rem"
+                  },
+                  "spacingScale": 2,
+                  "typography": {
+                    "body-md": {
+                      "fontFamily": "DM Sans",
+                      "fontSize": "14px",
+                      "fontWeight": "400",
+                      "lineHeight": "20px"
+                    },
+                    "body-sm": {
+                      "fontFamily": "DM Sans",
+                      "fontSize": "13px",
+                      "fontWeight": "400",
+                      "lineHeight": "18px"
+                    },
+                    "data-mono": {
+                      "fontFamily": "IBM Plex Mono",
+                      "fontSize": "13px",
+                      "fontWeight": "450",
+                      "lineHeight": "16px"
+                    },
+                    "headline-lg": {
+                      "fontFamily": "DM Sans",
+                      "fontSize": "30px",
+                      "fontWeight": "700",
+                      "letterSpacing": "-0.02em",
+                      "lineHeight": "38px"
+                    },
+                    "headline-lg-mobile": {
+                      "fontFamily": "DM Sans",
+                      "fontSize": "24px",
+                      "fontWeight": "700",
+                      "letterSpacing": "-0.01em",
+                      "lineHeight": "32px"
+                    },
+                    "headline-md": {
+                      "fontFamily": "DM Sans",
+                      "fontSize": "20px",
+                      "fontWeight": "600",
+                      "lineHeight": "28px"
+                    },
+                    "label-caps": {
+                      "fontFamily": "DM Sans",
+                      "fontSize": "11px",
+                      "fontWeight": "700",
+                      "letterSpacing": "0.05em",
+                      "lineHeight": "14px"
+                    }
+                  }
+                },
+                "title": "GridForge — Team Settings",
+                "width": "2560"
+              },
+              {
+                "designSystem": {
+                  "designSystem": {
+                    "displayName": "GridForge Internal Design System",
+                    "styleGuidelines": "## Brand & Style\nThe design system is engineered for high-density data management, blending the rigor of relational databases with the intuitive flexibility of modern spreadsheets. The aesthetic, \"Spreadsheet-Chic,\" prioritizes information density and functional elegance to serve high-trust enterprise environments.\n\nThe style leverages **Light Glassmorphism** and **Minimalism**. By using translucent layers and precise geometry, the interface maintains a sense of depth without sacrificing performance or clarity. The emotional response is one of absolute control, architectural precision, and professional reliability. Every pixel is intentional, avoiding decorative \"fluff\" in favor of schema intelligence and structural clarity.\n\n## Layout & Spacing\nThe layout follows a strict **12-column fluid grid** with a fixed **24px (1.5rem / p-6)** padding for main container units. \n\n- **Data Density:** Inside data grids, spacing tightens to a 4px baseline to maximize information per screen.\n- **Breakpoints:** \n  - **Desktop (1280px+):** Full 12-column visibility with persistent sidebars.\n  - **Tablet (768px - 1279px):** 8-column grid, sidebars collapse to icons.\n  - **Mobile (<767px):** 4-column grid, spreadsheet views utilize horizontal overflow scrolling for data integrity.\n\n## Elevation & Depth\nDepth is established through **Tonal Layering** and **Glassmorphism** rather than traditional heavy shadows.\n\n- **Level 0 (Background):** Pearl White (#F8FAFC).\n- **Level 1 (Cards/Surfaces):** White (#FFFFFF) with a 1px border (#E2E8F0) and a subtle `backdrop-filter: blur(12px)`.\n- **Level 2 (Dropdowns/Modals):** Increased blur (20px) and a soft, wide ambient shadow (0px 10px 25px -5px rgba(0,0,0,0.05)) to separate active interactive layers from the grid.\n- **Interaction:** Hovering over grid rows or interactive cards triggers a `duration-200` transition, slightly increasing the border-color contrast to Primary Teal.\n\n## Components\n- **Buttons:** Primary buttons use a solid Teal fill with white DM Sans Bold text. Secondary buttons use a \"Ghost\" style: a 1px Teal border and Teal text.\n- **Data Grid (Cells):** The core component. Features IBM Plex Mono text, 12px height, with a light gray bottom-border (#F1F5F9).\n- **Chips/Badges:** Small, 2px rounded corners. Use light-tinted backgrounds (e.g., light coral background with dark coral text) for status indicators.\n- **Input Fields:** Minimalist. White background, 1px border. On focus, the border transitions to Primary Teal with a subtle 2px outer glow.\n- **Cards:** White surfaces with **p-6 padding**, rounded-xl corners, and a `backdrop-blur` effect when positioned over colored background gradients or map views.\n- **Schema Visualizer:** Uses \"Nodes\" with 8px rounding, connected by 1px Primary Teal lines, utilizing the same glassmorphic surface treatment.",
+                    "theme": {
+                      "bodyFont": "DM_SANS",
+                      "bodyFontFamily": "Dm Sans",
+                      "colorMode": "LIGHT",
+                      "colorVariant": "FIDELITY",
+                      "customColor": "#0d9488",
+                      "designMd": "---\nname: GridForge Internal Design System\ncolors:\n  surface: '#f8f9ff'\n  surface-dim: '#cbdbf5'\n  surface-bright: '#f8f9ff'\n  surface-container-lowest: '#ffffff'\n  surface-container-low: '#eff4ff'\n  surface-container: '#e5eeff'\n  surface-container-high: '#dce9ff'\n  surface-container-highest: '#d3e4fe'\n  on-surface: '#0b1c30'\n  on-surface-variant: '#3d4947'\n  inverse-surface: '#213145'\n  inverse-on-surface: '#eaf1ff'\n  outline: '#6d7a77'\n  outline-variant: '#bcc9c6'\n  surface-tint: '#006a61'\n  primary: '#00685f'\n  on-primary: '#ffffff'\n  primary-container: '#008378'\n  on-primary-container: '#f4fffc'\n  inverse-primary: '#6bd8cb'\n  secondary: '#9d4300'\n  on-secondary: '#ffffff'\n  secondary-container: '#fd761a'\n  on-secondary-container: '#5c2400'\n  tertiary: '#4648d4'\n  on-tertiary: '#ffffff'\n  tertiary-container: '#6063ee'\n  on-tertiary-container: '#fffbff'\n  error: '#ba1a1a'\n  on-error: '#ffffff'\n  error-container: '#ffdad6'\n  on-error-container: '#93000a'\n  primary-fixed: '#89f5e7'\n  primary-fixed-dim: '#6bd8cb'\n  on-primary-fixed: '#00201d'\n  on-primary-fixed-variant: '#005049'\n  secondary-fixed: '#ffdbca'\n  secondary-fixed-dim: '#ffb690'\n  on-secondary-fixed: '#341100'\n  on-secondary-fixed-variant: '#783200'\n  tertiary-fixed: '#e1e0ff'\n  tertiary-fixed-dim: '#c0c1ff'\n  on-tertiary-fixed: '#07006c'\n  on-tertiary-fixed-variant: '#2f2ebe'\n  background: '#f8f9ff'\n  on-background: '#0b1c30'\n  surface-variant: '#d3e4fe'\ntypography:\n  headline-lg:\n    fontFamily: DM Sans\n    fontSize: 30px\n    fontWeight: '700'\n    lineHeight: 38px\n    letterSpacing: -0.02em\n  headline-lg-mobile:\n    fontFamily: DM Sans\n    fontSize: 24px\n    fontWeight: '700'\n    lineHeight: 32px\n    letterSpacing: -0.01em\n  headline-md:\n    fontFamily: DM Sans\n    fontSize: 20px\n    fontWeight: '600'\n    lineHeight: 28px\n  body-md:\n    fontFamily: DM Sans\n    fontSize: 14px\n    fontWeight: '400'\n    lineHeight: 20px\n  body-sm:\n    fontFamily: DM Sans\n    fontSize: 13px\n    fontWeight: '400'\n    lineHeight: 18px\n  data-mono:\n    fontFamily: IBM Plex Mono\n    fontSize: 13px\n    fontWeight: '450'\n    lineHeight: 16px\n  label-caps:\n    fontFamily: DM Sans\n    fontSize: 11px\n    fontWeight: '700'\n    lineHeight: 14px\n    letterSpacing: 0.05em\nrounded:\n  sm: 0.25rem\n  DEFAULT: 0.5rem\n  md: 0.75rem\n  lg: 1rem\n  xl: 1.5rem\n  full: 9999px\nspacing:\n  container-padding: 1.5rem\n  gutter: 1rem\n  cell-padding-x: 0.75rem\n  cell-padding-y: 0.5rem\n  grid-columns: '12'\n---\n\n## Brand & Style\nThe design system is engineered for high-density data management, blending the rigor of relational databases with the intuitive flexibility of modern spreadsheets. The aesthetic, \"Spreadsheet-Chic,\" prioritizes information density and functional elegance to serve high-trust enterprise environments.\n\nThe style leverages **Light Glassmorphism** and **Minimalism**. By using translucent layers and precise geometry, the interface maintains a sense of depth without sacrificing performance or clarity. The emotional response is one of absolute control, architectural precision, and professional reliability. Every pixel is intentional, avoiding decorative \"fluff\" in favor of schema intelligence and structural clarity.\n\n## Colors\nThis design system utilizes a sophisticated palette centered on **Teal (#0D9488)** as the primary brand anchor, representing stability and precision. **Coral (#F97316)** serves as a secondary accent for high-priority actions and data highlights.\n\nThe background is a crisp **Pearl White (#F8FAFC)**, providing a low-strain canvas for long-duration work. Data states are communicated through a functional neutral scale and semantic colors:\n- **Drift/Leak Severity:** Represented by a spectrum from Indigo (systemic) to Red (critical).\n- **Surface Transparency:** Surface cards use a pure White (#FFFFFF) with an 80-90% opacity alpha channel when overlaid, enabling the glassmorphic backdrop-blur effect.\n\n## Typography\nThe typographic system creates a clear hierarchy between UI navigation and raw data. \n\n- **DM Sans** is the workhorse for all interface elements, headings, and labels, chosen for its modern, geometric clarity and professional tone.\n- **IBM Plex Mono** is reserved strictly for data-specific content: Field IDs, SQL snippets, cell values in the grid, and schema definitions. This distinction ensures the user instantly recognizes \"system\" vs. \"user\" data.\n\nFor the Turkish-first requirement, specific attention is paid to the heights of ascenders and descenders to ensure diacritics (ğ, ş, ı, İ) do not collide at high-density line heights.\n\n## Layout & Spacing\nThe layout follows a strict **12-column fluid grid** with a fixed **24px (1.5rem / p-6)** padding for main container units. \n\n- **Data Density:** Inside data grids, spacing tightens to a 4px baseline to maximize information per screen.\n- **Breakpoints:** \n  - **Desktop (1280px+):** Full 12-column visibility with persistent sidebars.\n  - **Tablet (768px - 1279px):** 8-column grid, sidebars collapse to icons.\n  - **Mobile (<767px):** 4-column grid, spreadsheet views utilize horizontal overflow scrolling for data integrity.\n\n## Elevation & Depth\nDepth is established through **Tonal Layering** and **Glassmorphism** rather than traditional heavy shadows.\n\n- **Level 0 (Background):** Pearl White (#F8FAFC).\n- **Level 1 (Cards/Surfaces):** White (#FFFFFF) with a 1px border (#E2E8F0) and a subtle `backdrop-filter: blur(12px)`.\n- **Level 2 (Dropdowns/Modals):** Increased blur (20px) and a soft, wide ambient shadow (0px 10px 25px -5px rgba(0,0,0,0.05)) to separate active interactive layers from the grid.\n- **Interaction:** Hovering over grid rows or interactive cards triggers a `duration-200` transition, slightly increasing the border-color contrast to Primary Teal.\n\n## Shapes\nThe shape language is \"Calculated Softness.\" While the system is professional, 12px (**rounded-xl**) corners on major surface cards prevent the UI from feeling dated or overly \"Windows 95-brutalist.\"\n\nSmaller components like input fields and buttons utilize 8px (**rounded-lg**) to maintain a tighter, more functional appearance. Data cells remain sharp (0px) or slightly rounded (2px) to ensure grid lines remain perfectly vertical/horizontal for readability.\n\n## Components\n- **Buttons:** Primary buttons use a solid Teal fill with white DM Sans Bold text. Secondary buttons use a \"Ghost\" style: a 1px Teal border and Teal text.\n- **Data Grid (Cells):** The core component. Features IBM Plex Mono text, 12px height, with a light gray bottom-border (#F1F5F9).\n- **Chips/Badges:** Small, 2px rounded corners. Use light-tinted backgrounds (e.g., light coral background with dark coral text) for status indicators.\n- **Input Fields:** Minimalist. White background, 1px border. On focus, the border transitions to Primary Teal with a subtle 2px outer glow.\n- **Cards:** White surfaces with **p-6 padding**, rounded-xl corners, and a `backdrop-blur` effect when positioned over colored background gradients or map views.\n- **Schema Visualizer:** Uses \"Nodes\" with 8px rounding, connected by 1px Primary Teal lines, utilizing the same glassmorphic surface treatment.",
+                      "font": "DM_SANS",
+                      "headlineFont": "DM_SANS",
+                      "headlineFontFamily": "Dm Sans",
+                      "labelFontFamily": "ibmPlexMono",
+                      "namedColors": {
+                        "background": "#f8f9ff",
+                        "error": "#ba1a1a",
+                        "error_container": "#ffdad6",
+                        "inverse_on_surface": "#eaf1ff",
+                        "inverse_primary": "#6bd8cb",
+                        "inverse_surface": "#213145",
+                        "on_background": "#0b1c30",
+                        "on_error": "#ffffff",
+                        "on_error_container": "#93000a",
+                        "on_primary": "#ffffff",
+                        "on_primary_container": "#f4fffc",
+                        "on_primary_fixed": "#00201d",
+                        "on_primary_fixed_variant": "#005049",
+                        "on_secondary": "#ffffff",
+                        "on_secondary_container": "#5c2400",
+                        "on_secondary_fixed": "#341100",
+                        "on_secondary_fixed_variant": "#783200",
+                        "on_surface": "#0b1c30",
+                        "on_surface_variant": "#3d4947",
+                        "on_tertiary": "#ffffff",
+                        "on_tertiary_container": "#fffbff",
+                        "on_tertiary_fixed": "#07006c",
+                        "on_tertiary_fixed_variant": "#2f2ebe",
+                        "outline": "#6d7a77",
+                        "outline_variant": "#bcc9c6",
+                        "primary": "#00685f",
+                        "primary_container": "#008378",
+                        "primary_fixed": "#89f5e7",
+                        "primary_fixed_dim": "#6bd8cb",
+                        "secondary": "#9d4300",
+                        "secondary_container": "#fd761a",
+                        "secondary_fixed": "#ffdbca",
+                        "secondary_fixed_dim": "#ffb690",
+                        "surface": "#f8f9ff",
+                        "surface_bright": "#f8f9ff",
+                        "surface_container": "#e5eeff",
+                        "surface_container_high": "#dce9ff",
+                        "surface_container_highest": "#d3e4fe",
+                        "surface_container_low": "#eff4ff",
+                        "surface_container_lowest": "#ffffff",
+                        "surface_dim": "#cbdbf5",
+                        "surface_tint": "#006a61",
+                        "surface_variant": "#d3e4fe",
+                        "tertiary": "#4648d4",
+                        "tertiary_container": "#6063ee",
+                        "tertiary_fixed": "#e1e0ff",
+                        "tertiary_fixed_dim": "#c0c1ff"
+                      },
+                      "overrideNeutralColor": "#64748b",
+                      "overridePrimaryColor": "#0d9488",
+                      "overrideSecondaryColor": "#f97316",
+                      "overrideTertiaryColor": "#6366f1",
+                      "roundness": "ROUND_EIGHT",
+                      "spacing": {
+                        "cell-padding-x": "0.75rem",
+                        "cell-padding-y": "0.5rem",
+                        "container-padding": "1.5rem",
+                        "grid-columns": "12",
+                        "gutter": "1rem"
+                      },
+                      "spacingScale": 2,
+                      "typography": {
+                        "body-md": {
+                          "fontFamily": "DM Sans",
+                          "fontSize": "14px",
+                          "fontWeight": "400",
+                          "lineHeight": "20px"
+                        },
+                        "body-sm": {
+                          "fontFamily": "DM Sans",
+                          "fontSize": "13px",
+                          "fontWeight": "400",
+                          "lineHeight": "18px"
+                        },
+                        "data-mono": {
+                          "fontFamily": "IBM Plex Mono",
+                          "fontSize": "13px",
+                          "fontWeight": "450",
+                          "lineHeight": "16px"
+                        },
+                        "headline-lg": {
+                          "fontFamily": "DM Sans",
+                          "fontSize": "30px",
+                          "fontWeight": "700",
+                          "letterSpacing": "-0.02em",
+                          "lineHeight": "38px"
+                        },
+                        "headline-lg-mobile": {
+                          "fontFamily": "DM Sans",
+                          "fontSize": "24px",
+                          "fontWeight": "700",
+                          "letterSpacing": "-0.01em",
+                          "lineHeight": "32px"
+                        },
+                        "headline-md": {
+                          "fontFamily": "DM Sans",
+                          "fontSize": "20px",
+                          "fontWeight": "600",
+                          "lineHeight": "28px"
+                        },
+                        "label-caps": {
+                          "fontFamily": "DM Sans",
+                          "fontSize": "11px",
+                          "fontWeight": "700",
+                          "letterSpacing": "0.05em",
+                          "lineHeight": "14px"
+                        }
+                      }
+                    }
+                  },
+                  "name": "assets/7cdaac8627ca4334b06cd18a216b43ef",
+                  "version": "1"
+                },
+                "deviceType": "DESKTOP",
+                "generatedBy": "figaro_agent",
+                "height": "2048",
+                "htmlCode": {
+                  "downloadUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sXzM5MWJmM2I4NDBkNzQ3MzBhZTBiYjFlODViMGNjOWFmEgsSBxCX08aC_BwYAZIBIwoKcHJvamVjdF9pZBIVQhM2Njg0NjUyMjg2MDUyNDMyNzg4&filename=&opi=96797242",
+                  "mimeType": "text/html",
+                  "name": "projects/6684652286052432788/files/39bc00ece7574c0fbbfe048dfe0ff421"
+                },
+                "id": "6bd7fd0a575640fd9932f001f0ff8a54",
+                "name": "projects/6684652286052432788/screens/6bd7fd0a575640fd9932f001f0ff8a54",
+                "prompt": "PAGE 2 — METRICS DASHBOARD: A high-density analytical dashboard focused on formula health. Features:\n- 'Formula Dependency Heatmap': A grid-cols-12 layout of heatmap cells colored from teal (healthy) to coral (leak/overload).\n- 'Recovery Score' trend lines and charts.\n- Monetization tier indicators (Starter/Pro/Enterprise) shown as crisp badges in the header or sidebar.\n- Grid background with a subtle dot texture.\n- DM Sans for UI text and IBM Plex Mono for the recovery scores and field IDs.\n- 'Leak severity' colors used for status indicators.",
+                "screenMetadata": {
+                  "agentType": "PRO_AGENT",
+                  "status": "COMPLETE"
+                },
+                "screenType": "DESIGN",
+                "screenshot": {
+                  "downloadUrl": "https://lh3.googleusercontent.com/aida/AP1WRLt7AwHSKqn_gMRV4EglIDchWuGa2NpRb0Vwg_Z_ZV3swN7bYNk7ptsV1NQ4JPMZfkQAzVrGFkCLkVTZBiPJIFXh3l3h4T270t2e4I22JoQEyTA-gnlYzworwTXGq0SWyarAu6EgYiQHjpLj2Q6D-4iFwf0bW27qvRw65_yNZrK_w5nt3qb7bpUp1p9syk9du4Yx6T9VQWOd5cB_B8zVoIuYIJWf4v6qLUkk-_WsPAdShplUMFHBA8GylT0",
+                  "name": "projects/6684652286052432788/files/e58185d52f764a43a7d3020f10cb1dc4"
+                },
+                "theme": {
+                  "bodyFont": "DM_SANS",
+                  "bodyFontFamily": "Dm Sans",
+                  "colorMode": "LIGHT",
+                  "colorVariant": "FIDELITY",
+                  "customColor": "#0d9488",
+                  "font": "DM_SANS",
+                  "headlineFont": "DM_SANS",
+                  "headlineFontFamily": "Dm Sans",
+                  "labelFontFamily": "ibmPlexMono",
+                  "namedColors": {
+                    "background": "#f8f9ff",
+                    "error": "#ba1a1a",
+                    "error_container": "#ffdad6",
+                    "inverse_on_surface": "#eaf1ff",
+                    "inverse_primary": "#6bd8cb",
+                    "inverse_surface": "#213145",
+                    "on_background": "#0b1c30",
+                    "on_error": "#ffffff",
+                    "on_error_container": "#93000a",
+                    "on_primary": "#ffffff",
+                    "on_primary_container": "#f4fffc",
+                    "on_primary_fixed": "#00201d",
+                    "on_primary_fixed_variant": "#005049",
+                    "on_secondary": "#ffffff",
+                    "on_secondary_container": "#5c2400",
+                    "on_secondary_fixed": "#341100",
+                    "on_secondary_fixed_variant": "#783200",
+                    "on_surface": "#0b1c30",
+                    "on_surface_variant": "#3d4947",
+                    "on_tertiary": "#ffffff",
+                    "on_tertiary_container": "#fffbff",
+                    "on_tertiary_fixed": "#07006c",
+                    "on_tertiary_fixed_variant": "#2f2ebe",
+                    "outline": "#6d7a77",
+                    "outline_variant": "#bcc9c6",
+                    "primary": "#00685f",
+                    "primary_container": "#008378",
+                    "primary_fixed": "#89f5e7",
+                    "primary_fixed_dim": "#6bd8cb",
+                    "secondary": "#9d4300",
+                    "secondary_container": "#fd761a",
+                    "secondary_fixed": "#ffdbca",
+                    "secondary_fixed_dim": "#ffb690",
+                    "surface": "#f8f9ff",
+                    "surface_bright": "#f8f9ff",
+                    "surface_container": "#e5eeff",
+                    "surface_container_high": "#dce9ff",
+                    "surface_container_highest": "#d3e4fe",
+                    "surface_container_low": "#eff4ff",
+                    "surface_container_lowest": "#ffffff",
+                    "surface_dim": "#cbdbf5",
+                    "surface_tint": "#006a61",
+                    "surface_variant": "#d3e4fe",
+                    "tertiary": "#4648d4",
+                    "tertiary_container": "#6063ee",
+                    "tertiary_fixed": "#e1e0ff",
+                    "tertiary_fixed_dim": "#c0c1ff"
+                  },
+                  "overrideNeutralColor": "#64748b",
+                  "overridePrimaryColor": "#0d9488",
+                  "overrideSecondaryColor": "#f97316",
+                  "overrideTertiaryColor": "#6366f1",
+                  "roundness": "ROUND_EIGHT",
+                  "spacing": {
+                    "cell-padding-x": "0.75rem",
+                    "cell-padding-y": "0.5rem",
+                    "container-padding": "1.5rem",
+                    "grid-columns": "12",
+                    "gutter": "1rem"
+                  },
+                  "spacingScale": 2,
+                  "typography": {
+                    "body-md": {
+                      "fontFamily": "DM Sans",
+                      "fontSize": "14px",
+                      "fontWeight": "400",
+                      "lineHeight": "20px"
+                    },
+                    "body-sm": {
+                      "fontFamily": "DM Sans",
+                      "fontSize": "13px",
+                      "fontWeight": "400",
+                      "lineHeight": "18px"
+                    },
+                    "data-mono": {
+                      "fontFamily": "IBM Plex Mono",
+                      "fontSize": "13px",
+                      "fontWeight": "450",
+                      "lineHeight": "16px"
+                    },
+                    "headline-lg": {
+                      "fontFamily": "DM Sans",
+                      "fontSize": "30px",
+                      "fontWeight": "700",
+                      "letterSpacing": "-0.02em",
+                      "lineHeight": "38px"
+                    },
+                    "headline-lg-mobile": {
+                      "fontFamily": "DM Sans",
+                      "fontSize": "24px",
+                      "fontWeight": "700",
+                      "letterSpacing": "-0.01em",
+                      "lineHeight": "32px"
+                    },
+                    "headline-md": {
+                      "fontFamily": "DM Sans",
+                      "fontSize": "20px",
+                      "fontWeight": "600",
+                      "lineHeight": "28px"
+                    },
+                    "label-caps": {
+                      "fontFamily": "DM Sans",
+                      "fontSize": "11px",
+                      "fontWeight": "700",
+                      "letterSpacing": "0.05em",
+                      "lineHeight": "14px"
+                    }
+                  }
+                },
+                "title": "GridForge — Metrics Dashboard",
+                "width": "2560"
+              }
+            ],
+            "theme": {}
+          }
+        },
+        {
+          "text": "I have designed the GridForge platform with a premium, high-density SaaS aesthetic centered on its three core functional mutations. The system uses a 'pearl white' glassmorphic theme (#F8FAFC) with teal (#0D9488) and coral (#F97316) accents to denote system health and severity.\n\n**Key Deliverables:**\n\n1.  **Main Workspace (GridForge — Main Workspace):** A spreadsheet-centric environment featuring a schema-aware grid. It includes the **Field Inspector** slide-out drawer, which provides real-time formula dependency analysis and schema drift auto-resolve suggestions. Note the Turkish-first labels like *Yeni Tablo* and *Şema Drifti*.\n2.  **Metrics Dashboard (GridForge — Metrics Dashboard):** Focused on system integrity, this page showcases the **Formula Dependency Heatmap** (grid-cols-12) and table-level recovery scores. The layout leverages crisp IBM Plex Mono for data-heavy strings and DM Sans for UI clarity.\n3.  **Team Settings (GridForge — Team Settings):** A clean, enterprise-grade management interface for role assignments, API key matrices, and billing status, maintaining the strict **p-6 padding** and **rounded-xl** border radius established in the design system.\n\nThe typography scale and color palette have been applied via the **GridForge Internal Design System ([Design_System])** to ensure consistency across all operational views.\n\nHow would you like to refine the schema drift rule engine or the visual density of the heatmap?"
+        },
+        {
+          "suggestion": "Show the View Blast Radius radial graph"
+        },
+        {
+          "suggestion": "Switch the dashboard to dark mode"
+        },
+        {
+          "suggestion": "Add more linked-record mismatch indicators to the grid"
+        }
+      ],
+      "projectId": "6684652286052432788",
+      "sessionId": "13837769398855184511"
+    }
+  }
+}
